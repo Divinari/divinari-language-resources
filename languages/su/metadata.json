@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "language_code": "su",
+  "iso_639_3": "sun",
+  "iso_639_1": "su",
+  "english_name": "Sundanese",
+  "autonym": "ᮘᮞ ᮞᮥᮔ᮪ᮓ (Basa Sunda)",
+  "script_names": [
+    "Latin",
+    "Sundanese"
+  ],
+  "writing_direction": "ltr",
+  "status": "scaffold",
+  "verified_entry_count": 0,
+  "license": "CC-BY-4.0",
+  "origin_type": "maintainer_scaffold",
+  "source_citation": "Divinari Clean-Room Repository Scaffold (Zero Unverified Seed Rows)",
+  "attribution": [
+    {
+      "name": "Divinari Maintainers",
+      "role": "maintainer"
+    }
+  ],
+  "region_notes": "West Java (Pasundan), Indonesia"
+}

@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0.0",
+  "language_code": "ryu",
+  "iso_639_3": "ryu",
+  "iso_639_1": null,
+  "english_name": "Okinawan",
+  "autonym": "沖縄口 (うちなーぐち / Uchinaaguchi)",
+  "script_names": [
+    "Kanji",
+    "Hiragana",
+    "Katakana",
+    "Latin"
+  ],
+  "writing_direction": "ltr",
+  "status": "scaffold",
+  "verified_entry_count": 0,
+  "license": "CC-BY-4.0",
+  "origin_type": "maintainer_scaffold",
+  "source_citation": "Divinari Clean-Room Repository Scaffold (Zero Unverified Seed Rows)",
+  "attribution": [
+    {
+      "name": "Divinari Maintainers",
+      "role": "maintainer"
+    }
+  ],
+  "region_notes": "Okinawa & Ryukyu Islands, Japan"
+}

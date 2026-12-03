@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "language_code": "zh",
+  "iso_639_3": "cmn",
+  "iso_639_1": "zh",
+  "english_name": "Mandarin Chinese",
+  "autonym": "普通話 / 國語 (中文)",
+  "script_names": [
+    "Simplified Chinese",
+    "Traditional Chinese",
+    "Latin"
+  ],
+  "writing_direction": "ltr",
+  "status": "scaffold",
+  "verified_entry_count": 0,
+  "license": "CC-BY-4.0",
+  "origin_type": "maintainer_scaffold",
+  "source_citation": "Divinari Clean-Room Repository Scaffold (Zero Unverified Seed Rows)",
+  "attribution": [
+    {
+      "name": "Divinari Maintainers",
+      "role": "maintainer"
+    }
+  ],
+  "region_notes": "East Asia & Global Diaspora"
+}

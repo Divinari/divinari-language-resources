@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "language_code": "da",
+  "iso_639_3": "dan",
+  "iso_639_1": "da",
+  "english_name": "Danish",
+  "autonym": "Dansk",
+  "script_names": [
+    "Latin"
+  ],
+  "writing_direction": "ltr",
+  "status": "scaffold",
+  "verified_entry_count": 0,
+  "license": "CC-BY-4.0",
+  "origin_type": "maintainer_scaffold",
+  "source_citation": "Divinari Clean-Room Repository Scaffold (Zero Unverified Seed Rows)",
+  "attribution": [
+    {
+      "name": "Divinari Maintainers",
+      "role": "maintainer"
+    }
+  ],
+  "region_notes": "Denmark, Greenland, Faroe Islands"
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0.0",
+  "language_code": "bbc",
+  "iso_639_3": "bbc",
+  "iso_639_1": null,
+  "english_name": "Batak Toba",
+  "autonym": "ᯂᯖ ᯅᯖᯂ᯲ (Hata Batak)",
+  "script_names": [
+    "Latin",
+    "Batak"
+  ],
+  "writing_direction": "ltr",
+  "status": "scaffold",
+  "verified_entry_count": 0,
+  "license": "CC-BY-4.0",
+  "origin_type": "maintainer_scaffold",
+  "source_citation": "Divinari Clean-Room Repository Scaffold (Zero Unverified Seed Rows)",
+  "attribution": [
+    {
+      "name": "Divinari Maintainers",
+      "role": "maintainer"
+    }
+  ],
+  "region_notes": "Lake Toba & North Sumatra"
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0.0",
+  "language_code": "ja",
+  "iso_639_3": "jpn",
+  "iso_639_1": "ja",
+  "english_name": "Japanese",
+  "autonym": "日本語 (Nihongo)",
+  "script_names": [
+    "Kanji",
+    "Hiragana",
+    "Katakana"
+  ],
+  "writing_direction": "ltr",
+  "status": "scaffold",
+  "verified_entry_count": 0,
+  "license": "CC-BY-4.0",
+  "origin_type": "maintainer_scaffold",
+  "source_citation": "Divinari Clean-Room Repository Scaffold (Zero Unverified Seed Rows)",
+  "attribution": [
+    {
+      "name": "Divinari Maintainers",
+      "role": "maintainer"
+    }
+  ],
+  "region_notes": "Japan & Global"
+}

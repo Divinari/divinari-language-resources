@@ -1,0 +1,24 @@
+{
+  "schema_version": "1.0.0",
+  "language_code": "ru",
+  "iso_639_3": "rus",
+  "iso_639_1": "ru",
+  "english_name": "Russian",
+  "autonym": "Русский язык",
+  "script_names": [
+    "Cyrillic"
+  ],
+  "writing_direction": "ltr",
+  "status": "scaffold",
+  "verified_entry_count": 0,
+  "license": "CC-BY-4.0",
+  "origin_type": "maintainer_scaffold",
+  "source_citation": "Divinari Clean-Room Repository Scaffold (Zero Unverified Seed Rows)",
+  "attribution": [
+    {
+      "name": "Divinari Maintainers",
+      "role": "maintainer"
+    }
+  ],
+  "region_notes": "Eastern Europe, Northern Eurasia & Global Diaspora"
+}
