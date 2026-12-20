@@ -1,0 +1,2139 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "geez",
+  "script_name": "Ge'ez Fidel Syllabary",
+  "language_codes": [
+    "am"
+  ],
+  "unicode_block": {
+    "start": "U+1200",
+    "end": "U+1350"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "geez_ha",
+      "glyph": "ሀ",
+      "romanization": "hä",
+      "category": "vowel",
+      "codepoints": [
+        "U+1200"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.22
+            },
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/hə/",
+      "mnemonic": "U-shaped open vessel for Order 1 (ä) — the opening letter of the Fidel Ha-Hu order."
+    },
+    {
+      "character_id": "geez_hu",
+      "glyph": "ሁ",
+      "romanization": "hu",
+      "category": "vowel",
+      "codepoints": [
+        "U+1201"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.22
+            },
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/hu/",
+      "mnemonic": "Order 2 adds a short mid-right tick to ሀ to signal the rounded -u vowel."
+    },
+    {
+      "character_id": "geez_hi",
+      "glyph": "ሂ",
+      "romanization": "hi",
+      "category": "vowel",
+      "codepoints": [
+        "U+1202"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.22
+            },
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/hi/",
+      "mnemonic": "Order 3 extends the bottom-right foot outward for the high front -i vowel."
+    },
+    {
+      "character_id": "geez_haa",
+      "glyph": "ሃ",
+      "romanization": "ha",
+      "category": "vowel",
+      "codepoints": [
+        "U+1203"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.22
+            },
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ha/",
+      "mnemonic": "Order 4 shortens the left stem on U-forms to mark the open -a vowel."
+    },
+    {
+      "character_id": "geez_he",
+      "glyph": "ሄ",
+      "romanization": "he",
+      "category": "vowel",
+      "codepoints": [
+        "U+1204"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.22
+            },
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/he/",
+      "mnemonic": "Order 5 attaches a small loop at the lower right to signal the mid -e vowel."
+    },
+    {
+      "character_id": "geez_he_sixth",
+      "glyph": "ህ",
+      "romanization": "hə / h",
+      "category": "vowel",
+      "codepoints": [
+        "U+1205"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.22
+            },
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/hɨ/",
+      "mnemonic": "Order 6 (sadis) bends the top-left corner inward; used for -ə or bare syllable-final h."
+    },
+    {
+      "character_id": "geez_ho",
+      "glyph": "ሆ",
+      "romanization": "ho",
+      "category": "vowel",
+      "codepoints": [
+        "U+1206"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.22
+            },
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ho/",
+      "mnemonic": "Order 7 alters stem height and adds a side curve for the rounded -o vowel."
+    },
+    {
+      "character_id": "geez_la",
+      "glyph": "ለ",
+      "romanization": "lä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1208"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.78
+            },
+            {
+              "x": 0.24,
+              "y": 0.3
+            },
+            {
+              "x": 0.48,
+              "y": 0.24
+            },
+            {
+              "x": 0.48,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.3
+            },
+            {
+              "x": 0.74,
+              "y": 0.24
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/lə/",
+      "mnemonic": "Twin-legged arch resembling two walking legs: /l/ + ä."
+    },
+    {
+      "character_id": "geez_hha",
+      "glyph": "ሐ",
+      "romanization": "ḥä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1210"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.22
+            },
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.72
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/hə/",
+      "mnemonic": "Twin open uprights sharing a baseline bar; historically pharyngeal h."
+    },
+    {
+      "character_id": "geez_ma",
+      "glyph": "መ",
+      "romanization": "mä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1218"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.78
+            },
+            {
+              "x": 0.24,
+              "y": 0.3
+            },
+            {
+              "x": 0.48,
+              "y": 0.24
+            },
+            {
+              "x": 0.48,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.3
+            },
+            {
+              "x": 0.74,
+              "y": 0.24
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/mə/",
+      "mnemonic": "Symmetric forked top over twin bases: /m/ + ä."
+    },
+    {
+      "character_id": "geez_sza",
+      "glyph": "ሠ",
+      "romanization": "śä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1220"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.26
+            },
+            {
+              "x": 0.75,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.26
+            },
+            {
+              "x": 0.34,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/sə/",
+      "mnemonic": "Three-tined crown shape used in traditional words like ሠው (person)."
+    },
+    {
+      "character_id": "geez_ra",
+      "glyph": "ረ",
+      "romanization": "rä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1228"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.74
+            },
+            {
+              "x": 0.72,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.72,
+              "y": 0.22
+            },
+            {
+              "x": 0.72,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/rə/",
+      "mnemonic": "Compact hooked curve curving down to a flat foot: tapped alveolar /r/."
+    },
+    {
+      "character_id": "geez_sa",
+      "glyph": "ሰ",
+      "romanization": "sä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1230"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.35
+            },
+            {
+              "x": 0.28,
+              "y": 0.65
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.65
+            },
+            {
+              "x": 0.72,
+              "y": 0.35
+            },
+            {
+              "x": 0.5,
+              "y": 0.2
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.88
+            }
+          ]
+        }
+      ],
+      "ipa": "/sə/",
+      "mnemonic": "Rounded right-opening curve with a wide baseline: /s/ + ä."
+    },
+    {
+      "character_id": "geez_sha",
+      "glyph": "ሸ",
+      "romanization": "šä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1238"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʃə/",
+      "mnemonic": "ሰ crowned with a top horizontal diacritic bar to palatalize s -> sh (/ʃ/)."
+    },
+    {
+      "character_id": "geez_qa",
+      "glyph": "ቀ",
+      "romanization": "qä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1240"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.35
+            },
+            {
+              "x": 0.28,
+              "y": 0.65
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.65
+            },
+            {
+              "x": 0.72,
+              "y": 0.35
+            },
+            {
+              "x": 0.5,
+              "y": 0.2
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.88
+            }
+          ]
+        }
+      ],
+      "ipa": "/kʼə/",
+      "mnemonic": "Circle head atop a T-crossed stem: glottalized velar ejective /k'/."
+    },
+    {
+      "character_id": "geez_ba",
+      "glyph": "በ",
+      "romanization": "bä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1260"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.78
+            },
+            {
+              "x": 0.24,
+              "y": 0.3
+            },
+            {
+              "x": 0.48,
+              "y": 0.24
+            },
+            {
+              "x": 0.48,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.3
+            },
+            {
+              "x": 0.74,
+              "y": 0.24
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/bə/",
+      "mnemonic": "Clean open arch curving right and down: voiced bilabial /b/."
+    },
+    {
+      "character_id": "geez_va",
+      "glyph": "ቨ",
+      "romanization": "vä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1268"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/və/",
+      "mnemonic": "በ topped with a bar marks labiodental /v/ in modern loanwords."
+    },
+    {
+      "character_id": "geez_ta",
+      "glyph": "ተ",
+      "romanization": "tä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1270"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/tə/",
+      "mnemonic": "Flat top bar resting on a single centered vertical stem: /t/ + ä."
+    },
+    {
+      "character_id": "geez_cha",
+      "glyph": "ቸ",
+      "romanization": "čä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1278"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʃə/",
+      "mnemonic": "ተ with an extra mid-bar crosspiece palatalizes t -> ch (/tʃ/)."
+    },
+    {
+      "character_id": "geez_xa",
+      "glyph": "ኀ",
+      "romanization": "ḫä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1280"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.26
+            },
+            {
+              "x": 0.75,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.26
+            },
+            {
+              "x": 0.34,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/hə/",
+      "mnemonic": "Tall arched trident inherited from ancient Ge'ez velar fricative; pronounced /h/ in Amharic."
+    },
+    {
+      "character_id": "geez_na",
+      "glyph": "ነ",
+      "romanization": "nä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1290"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.74
+            },
+            {
+              "x": 0.72,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.72,
+              "y": 0.22
+            },
+            {
+              "x": 0.72,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/nə/",
+      "mnemonic": "Tall upright stem stepping out onto a right horizontal foot: /n/ + ä."
+    },
+    {
+      "character_id": "geez_nya",
+      "glyph": "ኘ",
+      "romanization": "ñä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1298"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɲə/",
+      "mnemonic": "ነ topped with a flat roof bar palatalizes n -> ñ (/ɲ/, as in canyon)."
+    },
+    {
+      "character_id": "geez_glottal_a",
+      "glyph": "አ",
+      "romanization": "ʾä",
+      "category": "consonant",
+      "codepoints": [
+        "U+12A0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.78
+            },
+            {
+              "x": 0.24,
+              "y": 0.3
+            },
+            {
+              "x": 0.48,
+              "y": 0.24
+            },
+            {
+              "x": 0.48,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.3
+            },
+            {
+              "x": 0.74,
+              "y": 0.24
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ə/",
+      "mnemonic": "Glottal onset letter carrying pure vowels; base Order 1 begins words like አሳ."
+    },
+    {
+      "character_id": "geez_ka",
+      "glyph": "ከ",
+      "romanization": "kä",
+      "category": "consonant",
+      "codepoints": [
+        "U+12A8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.78
+            },
+            {
+              "x": 0.24,
+              "y": 0.3
+            },
+            {
+              "x": 0.48,
+              "y": 0.24
+            },
+            {
+              "x": 0.48,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.3
+            },
+            {
+              "x": 0.74,
+              "y": 0.24
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/kə/",
+      "mnemonic": "Twin vertical legs joined at the top arch: plain voiceless velar /k/."
+    },
+    {
+      "character_id": "geez_wa",
+      "glyph": "ወ",
+      "romanization": "wä",
+      "category": "consonant",
+      "codepoints": [
+        "U+12C8"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.26
+            },
+            {
+              "x": 0.75,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.26
+            },
+            {
+              "x": 0.34,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/wə/",
+      "mnemonic": "Two symmetrical side loops joined along a central belt: /w/ + ä."
+    },
+    {
+      "character_id": "geez_pharyngeal_a",
+      "glyph": "ዐ",
+      "romanization": "ʿä",
+      "category": "consonant",
+      "codepoints": [
+        "U+12D0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.35
+            },
+            {
+              "x": 0.28,
+              "y": 0.65
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.65
+            },
+            {
+              "x": 0.72,
+              "y": 0.35
+            },
+            {
+              "x": 0.5,
+              "y": 0.2
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.88
+            }
+          ]
+        }
+      ],
+      "ipa": "/a/",
+      "mnemonic": "Oval loop letter historically encoding a voiced pharyngeal consonant."
+    },
+    {
+      "character_id": "geez_za",
+      "glyph": "ዘ",
+      "romanization": "zä",
+      "category": "consonant",
+      "codepoints": [
+        "U+12D8"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/zə/",
+      "mnemonic": "Horizontal top bar connected by a stem to a lower horizontal bar: /z/."
+    },
+    {
+      "character_id": "geez_zha",
+      "glyph": "ዠ",
+      "romanization": "žä",
+      "category": "consonant",
+      "codepoints": [
+        "U+12E0"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʒə/",
+      "mnemonic": "ዘ topped with an upper bar palatalizes z -> zh (/ʒ/, as in measure)."
+    },
+    {
+      "character_id": "geez_ya",
+      "glyph": "የ",
+      "romanization": "yä",
+      "category": "consonant",
+      "codepoints": [
+        "U+12E8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.35
+            },
+            {
+              "x": 0.28,
+              "y": 0.65
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.65
+            },
+            {
+              "x": 0.72,
+              "y": 0.35
+            },
+            {
+              "x": 0.5,
+              "y": 0.2
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.88
+            }
+          ]
+        }
+      ],
+      "ipa": "/jə/",
+      "mnemonic": "Circular head perched above a leftward stem: palatal glide /j/ (English y)."
+    },
+    {
+      "character_id": "geez_da",
+      "glyph": "ደ",
+      "romanization": "dä",
+      "category": "consonant",
+      "codepoints": [
+        "U+12F0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.35
+            },
+            {
+              "x": 0.28,
+              "y": 0.65
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.65
+            },
+            {
+              "x": 0.72,
+              "y": 0.35
+            },
+            {
+              "x": 0.5,
+              "y": 0.2
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.88
+            }
+          ]
+        }
+      ],
+      "ipa": "/də/",
+      "mnemonic": "Rounded upper belly balanced on a short right stem: /d/ + ä."
+    },
+    {
+      "character_id": "geez_ja",
+      "glyph": "ጀ",
+      "romanization": "ǧä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1300"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.35
+            },
+            {
+              "x": 0.28,
+              "y": 0.65
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.65
+            },
+            {
+              "x": 0.72,
+              "y": 0.35
+            },
+            {
+              "x": 0.5,
+              "y": 0.2
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.88
+            }
+          ]
+        }
+      ],
+      "ipa": "/dʒə/",
+      "mnemonic": "ደ carrying a small shoulder hook palatalizes d -> j (/dʒ/)."
+    },
+    {
+      "character_id": "geez_ga",
+      "glyph": "ገ",
+      "romanization": "gä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1308"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.74
+            },
+            {
+              "x": 0.72,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.72,
+              "y": 0.22
+            },
+            {
+              "x": 0.72,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/gə/",
+      "mnemonic": "Single sweeping left-hand hook on a straight right stem: hard /g/."
+    },
+    {
+      "character_id": "geez_tta",
+      "glyph": "ጠ",
+      "romanization": "ṭä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1320"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.26
+            },
+            {
+              "x": 0.75,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.26
+            },
+            {
+              "x": 0.34,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʼə/",
+      "mnemonic": "Three vertical posts enclosed on a common base: crisp alveolar ejective /t'/."
+    },
+    {
+      "character_id": "geez_tcha",
+      "glyph": "ጨ",
+      "romanization": "č̣ä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1328"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.26
+            },
+            {
+              "x": 0.75,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.26
+            },
+            {
+              "x": 0.34,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʃʼə/",
+      "mnemonic": "ጠ crowned with a top bar produces palatal ejective ch' (/tʃʼ/)."
+    },
+    {
+      "character_id": "geez_ppa",
+      "glyph": "ጰ",
+      "romanization": "p̣ä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1330"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.26
+            },
+            {
+              "x": 0.75,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.26
+            },
+            {
+              "x": 0.34,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.78
+            },
+            {
+              "x": 0.68,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/pʼə/",
+      "mnemonic": "Three-lobed rounded enclosure on a square frame: bilabial ejective /p'/."
+    },
+    {
+      "character_id": "geez_tsa",
+      "glyph": "ጸ",
+      "romanization": "ṣä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1338"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.74
+            },
+            {
+              "x": 0.72,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.72,
+              "y": 0.22
+            },
+            {
+              "x": 0.72,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/tsʼə/",
+      "mnemonic": "Curved lower hook linked to a wide base foot: sibilant ejective /ts'/."
+    },
+    {
+      "character_id": "geez_tza",
+      "glyph": "ፀ",
+      "romanization": "ṣ́ä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1340"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.35
+            },
+            {
+              "x": 0.28,
+              "y": 0.65
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.65
+            },
+            {
+              "x": 0.72,
+              "y": 0.35
+            },
+            {
+              "x": 0.5,
+              "y": 0.2
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.88
+            }
+          ]
+        }
+      ],
+      "ipa": "/tsʼə/",
+      "mnemonic": "Classic Ge'ez crescent-loop ejective used in core words like ፀሐይ (sun)."
+    },
+    {
+      "character_id": "geez_fa",
+      "glyph": "ፈ",
+      "romanization": "fä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1348"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.74
+            },
+            {
+              "x": 0.72,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.72,
+              "y": 0.22
+            },
+            {
+              "x": 0.72,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/fə/",
+      "mnemonic": "Sweeping left loop crossing into a wide horizontal base: /f/ + ä."
+    },
+    {
+      "character_id": "geez_pa",
+      "glyph": "ፐ",
+      "romanization": "pä",
+      "category": "consonant",
+      "codepoints": [
+        "U+1350"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.78
+            },
+            {
+              "x": 0.24,
+              "y": 0.3
+            },
+            {
+              "x": 0.48,
+              "y": 0.24
+            },
+            {
+              "x": 0.48,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.3
+            },
+            {
+              "x": 0.74,
+              "y": 0.24
+            },
+            {
+              "x": 0.74,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/pə/",
+      "mnemonic": "Horizontal bar carried by two symmetrical side legs: plain bilabial /p/."
+    }
+  ]
+}

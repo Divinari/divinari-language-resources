@@ -1,0 +1,722 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "batak",
+  "script_name": "Surat Batak",
+  "language_codes": [
+    "bbc"
+  ],
+  "unicode_block": {
+    "start": "U+1BC0",
+    "end": "U+1BEE"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "bbc_a",
+      "glyph": "ᯀ",
+      "romanization": "a",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BC0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/a/",
+      "mnemonic": "Independent Batak vowel A."
+    },
+    {
+      "character_id": "bbc_ha",
+      "glyph": "ᯂ",
+      "romanization": "ha/ka",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BC2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ha/",
+      "mnemonic": "Base syllable Ha/Ka."
+    },
+    {
+      "character_id": "bbc_ba",
+      "glyph": "ᯅ",
+      "romanization": "ba",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BC5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ba/",
+      "mnemonic": "Base syllable Ba (as in Batak)."
+    },
+    {
+      "character_id": "bbc_pa",
+      "glyph": "ᯇ",
+      "romanization": "pa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BC7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/pa/",
+      "mnemonic": "Base syllable Pa."
+    },
+    {
+      "character_id": "bbc_na",
+      "glyph": "ᯉ",
+      "romanization": "na",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BC9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/na/",
+      "mnemonic": "Base syllable Na."
+    },
+    {
+      "character_id": "bbc_wa",
+      "glyph": "ᯋ",
+      "romanization": "wa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BCB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/wa/",
+      "mnemonic": "Base syllable Wa."
+    },
+    {
+      "character_id": "bbc_ga",
+      "glyph": "ᯎ",
+      "romanization": "ga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BCE"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/ga/",
+      "mnemonic": "Base syllable Ga."
+    },
+    {
+      "character_id": "bbc_ja",
+      "glyph": "ᯐ",
+      "romanization": "ja",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BD0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/dʒa/",
+      "mnemonic": "Base syllable Ja."
+    },
+    {
+      "character_id": "bbc_da",
+      "glyph": "ᯑ",
+      "romanization": "da",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BD1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/da/",
+      "mnemonic": "Base syllable Da."
+    },
+    {
+      "character_id": "bbc_ra",
+      "glyph": "ᯒ",
+      "romanization": "ra",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BD2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/ra/",
+      "mnemonic": "Base syllable Ra."
+    },
+    {
+      "character_id": "bbc_ma",
+      "glyph": "ᯔ",
+      "romanization": "ma",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BD4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ma/",
+      "mnemonic": "Base syllable Ma."
+    },
+    {
+      "character_id": "bbc_ta",
+      "glyph": "ᯖ",
+      "romanization": "ta",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BD6"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ta/",
+      "mnemonic": "Base syllable Ta."
+    },
+    {
+      "character_id": "bbc_sa",
+      "glyph": "ᯘ",
+      "romanization": "sa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BD8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/sa/",
+      "mnemonic": "Base syllable Sa."
+    },
+    {
+      "character_id": "bbc_i",
+      "glyph": "ᯪ",
+      "romanization": "haluan (-i)",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BEA"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/-i/",
+      "mnemonic": "Rightward stroke changing vowel to -i."
+    },
+    {
+      "character_id": "bbc_u",
+      "glyph": "ᯮ",
+      "romanization": "haborotan (-u)",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BEE"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/-u/",
+      "mnemonic": "Downward hook changing vowel to -u."
+    },
+    {
+      "character_id": "bbc_o",
+      "glyph": "ᯬ",
+      "romanization": "siala (-o)",
+      "category": "consonant",
+      "codepoints": [
+        "U+1BEC"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/-o/",
+      "mnemonic": "Right mark changing vowel to -o."
+    }
+  ]
+}

@@ -1,0 +1,2986 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "canadian-syllabics",
+  "script_name": "Canadian Aboriginal Syllabics",
+  "language_codes": [
+    "iu",
+    "crk",
+    "oj"
+  ],
+  "unicode_block": {
+    "start": "U+1401",
+    "end": "U+1670"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "cans_e",
+      "glyph": "ᐁ",
+      "romanization": "e",
+      "category": "vowel",
+      "codepoints": [
+        "U+1401"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/e/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_i",
+      "glyph": "ᐃ",
+      "romanization": "i",
+      "category": "vowel",
+      "codepoints": [
+        "U+1403"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/i/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_u",
+      "glyph": "ᐅ",
+      "romanization": "u",
+      "category": "vowel",
+      "codepoints": [
+        "U+1405"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/u/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_a",
+      "glyph": "ᐊ",
+      "romanization": "a",
+      "category": "vowel",
+      "codepoints": [
+        "U+140A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/a/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_ii",
+      "glyph": "ᐄ",
+      "romanization": "ii",
+      "category": "vowel",
+      "codepoints": [
+        "U+1404"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/iː/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_pe",
+      "glyph": "ᐯ",
+      "romanization": "pe",
+      "category": "syllable",
+      "codepoints": [
+        "U+142F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/pe/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_pi",
+      "glyph": "ᐱ",
+      "romanization": "pi",
+      "category": "syllable",
+      "codepoints": [
+        "U+1431"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/pi/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_pu",
+      "glyph": "ᐳ",
+      "romanization": "pu",
+      "category": "syllable",
+      "codepoints": [
+        "U+1433"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/pu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_pa",
+      "glyph": "ᐸ",
+      "romanization": "pa",
+      "category": "syllable",
+      "codepoints": [
+        "U+1438"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/pa/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_p",
+      "glyph": "ᑉ",
+      "romanization": "-p",
+      "category": "syllable",
+      "codepoints": [
+        "U+1449"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/p/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'p' (coda final)."
+    },
+    {
+      "character_id": "cans_te",
+      "glyph": "ᑌ",
+      "romanization": "te",
+      "category": "syllable",
+      "codepoints": [
+        "U+144C"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/te/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_ti",
+      "glyph": "ᑎ",
+      "romanization": "ti",
+      "category": "syllable",
+      "codepoints": [
+        "U+144E"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ti/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_tu",
+      "glyph": "ᑐ",
+      "romanization": "tu",
+      "category": "syllable",
+      "codepoints": [
+        "U+1450"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/tu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_ta",
+      "glyph": "ᑕ",
+      "romanization": "ta",
+      "category": "syllable",
+      "codepoints": [
+        "U+1455"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ta/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_t",
+      "glyph": "ᑦ",
+      "romanization": "-t",
+      "category": "syllable",
+      "codepoints": [
+        "U+1466"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/t/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 't' (coda final)."
+    },
+    {
+      "character_id": "cans_ke",
+      "glyph": "ᑫ",
+      "romanization": "ke",
+      "category": "syllable",
+      "codepoints": [
+        "U+146B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ke/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_ki",
+      "glyph": "ᑭ",
+      "romanization": "ki",
+      "category": "syllable",
+      "codepoints": [
+        "U+146D"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ki/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_ku",
+      "glyph": "ᑯ",
+      "romanization": "ku",
+      "category": "syllable",
+      "codepoints": [
+        "U+146F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ku/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_ka",
+      "glyph": "ᑲ",
+      "romanization": "ka",
+      "category": "syllable",
+      "codepoints": [
+        "U+1472"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ka/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_k",
+      "glyph": "ᒃ",
+      "romanization": "-k",
+      "category": "syllable",
+      "codepoints": [
+        "U+1483"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/k/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'k' (coda final)."
+    },
+    {
+      "character_id": "cans_ge",
+      "glyph": "ᒉ",
+      "romanization": "ge",
+      "category": "syllable",
+      "codepoints": [
+        "U+1489"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɣe/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_gi",
+      "glyph": "ᒋ",
+      "romanization": "gi",
+      "category": "syllable",
+      "codepoints": [
+        "U+148B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɣi/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_gu",
+      "glyph": "ᒍ",
+      "romanization": "gu",
+      "category": "syllable",
+      "codepoints": [
+        "U+148D"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɣu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_ga",
+      "glyph": "ᒐ",
+      "romanization": "ga",
+      "category": "syllable",
+      "codepoints": [
+        "U+1490"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɣa/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_g",
+      "glyph": "ᒡ",
+      "romanization": "-g",
+      "category": "syllable",
+      "codepoints": [
+        "U+14A1"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɣ/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'g' (coda final)."
+    },
+    {
+      "character_id": "cans_me",
+      "glyph": "ᒣ",
+      "romanization": "me",
+      "category": "syllable",
+      "codepoints": [
+        "U+14A3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/me/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_mi",
+      "glyph": "ᒥ",
+      "romanization": "mi",
+      "category": "syllable",
+      "codepoints": [
+        "U+14A5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/mi/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_mu",
+      "glyph": "ᒧ",
+      "romanization": "mu",
+      "category": "syllable",
+      "codepoints": [
+        "U+14A7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/mu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_ma",
+      "glyph": "ᒪ",
+      "romanization": "ma",
+      "category": "syllable",
+      "codepoints": [
+        "U+14AA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ma/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_m",
+      "glyph": "ᒻ",
+      "romanization": "-m",
+      "category": "syllable",
+      "codepoints": [
+        "U+14BB"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/m/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'm' (coda final)."
+    },
+    {
+      "character_id": "cans_ne",
+      "glyph": "ᓀ",
+      "romanization": "ne",
+      "category": "syllable",
+      "codepoints": [
+        "U+14C0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ne/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_ni",
+      "glyph": "ᓂ",
+      "romanization": "ni",
+      "category": "syllable",
+      "codepoints": [
+        "U+14C2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ni/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_nu",
+      "glyph": "ᓄ",
+      "romanization": "nu",
+      "category": "syllable",
+      "codepoints": [
+        "U+14C4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/nu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_na",
+      "glyph": "ᓇ",
+      "romanization": "na",
+      "category": "syllable",
+      "codepoints": [
+        "U+14C7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/na/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_n",
+      "glyph": "ᓐ",
+      "romanization": "-n",
+      "category": "syllable",
+      "codepoints": [
+        "U+14D0"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/n/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'n' (coda final)."
+    },
+    {
+      "character_id": "cans_se",
+      "glyph": "ᓭ",
+      "romanization": "se",
+      "category": "syllable",
+      "codepoints": [
+        "U+14ED"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/se/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_si",
+      "glyph": "ᓯ",
+      "romanization": "si",
+      "category": "syllable",
+      "codepoints": [
+        "U+14EF"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/si/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_su",
+      "glyph": "ᓱ",
+      "romanization": "su",
+      "category": "syllable",
+      "codepoints": [
+        "U+14F1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/su/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_sa",
+      "glyph": "ᓴ",
+      "romanization": "sa",
+      "category": "syllable",
+      "codepoints": [
+        "U+14F4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/sa/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_s",
+      "glyph": "ᔅ",
+      "romanization": "-s",
+      "category": "syllable",
+      "codepoints": [
+        "U+1505"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/s/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 's' (coda final)."
+    },
+    {
+      "character_id": "cans_le",
+      "glyph": "ᓓ",
+      "romanization": "le",
+      "category": "syllable",
+      "codepoints": [
+        "U+14D3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/le/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_li",
+      "glyph": "ᓕ",
+      "romanization": "li",
+      "category": "syllable",
+      "codepoints": [
+        "U+14D5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/li/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_lu",
+      "glyph": "ᓗ",
+      "romanization": "lu",
+      "category": "syllable",
+      "codepoints": [
+        "U+14D7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/lu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_la",
+      "glyph": "ᓚ",
+      "romanization": "la",
+      "category": "syllable",
+      "codepoints": [
+        "U+14DA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/la/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_l",
+      "glyph": "ᓪ",
+      "romanization": "-l",
+      "category": "syllable",
+      "codepoints": [
+        "U+14EA"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/l/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'l' (coda final)."
+    },
+    {
+      "character_id": "cans_je",
+      "glyph": "ᔦ",
+      "romanization": "je",
+      "category": "syllable",
+      "codepoints": [
+        "U+1526"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/je/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_ji",
+      "glyph": "ᔨ",
+      "romanization": "ji",
+      "category": "syllable",
+      "codepoints": [
+        "U+1528"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ji/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_ju",
+      "glyph": "ᔪ",
+      "romanization": "ju",
+      "category": "syllable",
+      "codepoints": [
+        "U+152A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ju/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_ja",
+      "glyph": "ᔭ",
+      "romanization": "ja",
+      "category": "syllable",
+      "codepoints": [
+        "U+152D"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ja/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_j",
+      "glyph": "ᔾ",
+      "romanization": "-j",
+      "category": "syllable",
+      "codepoints": [
+        "U+153E"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/j/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'j' (coda final)."
+    },
+    {
+      "character_id": "cans_ve",
+      "glyph": "ᕓ",
+      "romanization": "ve",
+      "category": "syllable",
+      "codepoints": [
+        "U+1553"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ve/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_vi",
+      "glyph": "ᕕ",
+      "romanization": "vi",
+      "category": "syllable",
+      "codepoints": [
+        "U+1555"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/vi/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_vu",
+      "glyph": "ᕗ",
+      "romanization": "vu",
+      "category": "syllable",
+      "codepoints": [
+        "U+1557"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/vu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_va",
+      "glyph": "ᕙ",
+      "romanization": "va",
+      "category": "syllable",
+      "codepoints": [
+        "U+1559"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/va/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_v",
+      "glyph": "ᕝ",
+      "romanization": "-v",
+      "category": "syllable",
+      "codepoints": [
+        "U+155D"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/v/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'v' (coda final)."
+    },
+    {
+      "character_id": "cans_re",
+      "glyph": "ᕂ",
+      "romanization": "re",
+      "category": "syllable",
+      "codepoints": [
+        "U+1542"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʁe/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_ri",
+      "glyph": "ᕆ",
+      "romanization": "ri",
+      "category": "syllable",
+      "codepoints": [
+        "U+1546"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʁi/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_ru",
+      "glyph": "ᕈ",
+      "romanization": "ru",
+      "category": "syllable",
+      "codepoints": [
+        "U+1548"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʁu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_ra",
+      "glyph": "ᕋ",
+      "romanization": "ra",
+      "category": "syllable",
+      "codepoints": [
+        "U+154B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʁa/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_r",
+      "glyph": "ᕐ",
+      "romanization": "-r",
+      "category": "syllable",
+      "codepoints": [
+        "U+1550"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʁ/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'r' (coda final)."
+    },
+    {
+      "character_id": "cans_qe",
+      "glyph": "ᙯ",
+      "romanization": "qe",
+      "category": "syllable",
+      "codepoints": [
+        "U+166F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/qe/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_qi",
+      "glyph": "ᕿ",
+      "romanization": "qi",
+      "category": "syllable",
+      "codepoints": [
+        "U+157F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/qi/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_qu",
+      "glyph": "ᖁ",
+      "romanization": "qu",
+      "category": "syllable",
+      "codepoints": [
+        "U+1581"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/qu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_qa",
+      "glyph": "ᖃ",
+      "romanization": "qa",
+      "category": "syllable",
+      "codepoints": [
+        "U+1583"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/qa/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_q",
+      "glyph": "ᖅ",
+      "romanization": "-q",
+      "category": "syllable",
+      "codepoints": [
+        "U+1585"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/q/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'q' (coda final)."
+    },
+    {
+      "character_id": "cans_nge",
+      "glyph": "ᙰ",
+      "romanization": "nge",
+      "category": "syllable",
+      "codepoints": [
+        "U+1670"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.25
+            },
+            {
+              "x": 0.7,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋe/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'e' (open syllable)."
+    },
+    {
+      "character_id": "cans_ngi",
+      "glyph": "ᖏ",
+      "romanization": "ngi",
+      "category": "syllable",
+      "codepoints": [
+        "U+158F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            },
+            {
+              "x": 0.25,
+              "y": 0.75
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋi/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'i' (open syllable)."
+    },
+    {
+      "character_id": "cans_ngu",
+      "glyph": "ᖑ",
+      "romanization": "ngu",
+      "category": "syllable",
+      "codepoints": [
+        "U+1591"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.5
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋu/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'u' (open syllable)."
+    },
+    {
+      "character_id": "cans_nga",
+      "glyph": "ᖓ",
+      "romanization": "nga",
+      "category": "syllable",
+      "codepoints": [
+        "U+1593"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.75,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋa/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'a' (open syllable)."
+    },
+    {
+      "character_id": "cans_fin_ng",
+      "glyph": "ᖕ",
+      "romanization": "-ng",
+      "category": "syllable",
+      "codepoints": [
+        "U+1595"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.35,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋ/",
+      "mnemonic": "Rotational triangle/stem oriented for vowel 'g' (coda final)."
+    }
+  ]
+}

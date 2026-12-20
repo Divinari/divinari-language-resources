@@ -1,0 +1,714 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "buginese",
+  "script_name": "Lontara Script",
+  "language_codes": [
+    "bug"
+  ],
+  "unicode_block": {
+    "start": "U+1A00",
+    "end": "U+1A1A"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "bug_ka",
+      "glyph": "ᨀ",
+      "romanization": "ka",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A00"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/ka/",
+      "mnemonic": "Twin chevron Ka."
+    },
+    {
+      "character_id": "bug_ga",
+      "glyph": "ᨁ",
+      "romanization": "ga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A01"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/ga/",
+      "mnemonic": "Chevron + top peak Ga."
+    },
+    {
+      "character_id": "bug_nga",
+      "glyph": "ᨂ",
+      "romanization": "nga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A02"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋa/",
+      "mnemonic": "Triple peak Nga."
+    },
+    {
+      "character_id": "bug_pa",
+      "glyph": "ᨄ",
+      "romanization": "pa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A04"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/pa/",
+      "mnemonic": "Inverted chevron Pa."
+    },
+    {
+      "character_id": "bug_ba",
+      "glyph": "ᨅ",
+      "romanization": "ba",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A05"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ba/",
+      "mnemonic": "Triple wave Ba."
+    },
+    {
+      "character_id": "bug_ma",
+      "glyph": "ᨆ",
+      "romanization": "ma",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A06"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/ma/",
+      "mnemonic": "Sharp zigzag Ma."
+    },
+    {
+      "character_id": "bug_ta",
+      "glyph": "ᨈ",
+      "romanization": "ta",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A08"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ta/",
+      "mnemonic": "Waved peak Ta."
+    },
+    {
+      "character_id": "bug_da",
+      "glyph": "ᨉ",
+      "romanization": "da",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A09"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/da/",
+      "mnemonic": "Double-pointed Da."
+    },
+    {
+      "character_id": "bug_na",
+      "glyph": "ᨊ",
+      "romanization": "na",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A0A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/na/",
+      "mnemonic": "Rounded arch Na."
+    },
+    {
+      "character_id": "bug_la",
+      "glyph": "ᨒ",
+      "romanization": "la",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A12"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/la/",
+      "mnemonic": "Looped spiral La (Lontara)."
+    },
+    {
+      "character_id": "bug_wa",
+      "glyph": "ᨓ",
+      "romanization": "wa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A13"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/wa/",
+      "mnemonic": "Flowing Wa."
+    },
+    {
+      "character_id": "bug_sa",
+      "glyph": "ᨔ",
+      "romanization": "sa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A14"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/sa/",
+      "mnemonic": "Peak-dot Sibilant Sa."
+    },
+    {
+      "character_id": "bug_a",
+      "glyph": "ᨕ",
+      "romanization": "a",
+      "category": "consonant",
+      "codepoints": [
+        "U+1A15"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʔa/",
+      "mnemonic": "Base glottal vowel carrier A."
+    },
+    {
+      "character_id": "bug_i",
+      "glyph": "ᨗ",
+      "romanization": "tetti' riase' (-i)",
+      "category": "vowel",
+      "codepoints": [
+        "U+1A17"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/-i/",
+      "mnemonic": "Upper dot turning inherent -a to -i."
+    },
+    {
+      "character_id": "bug_u",
+      "glyph": "ᨘ",
+      "romanization": "tetti' riawa (-u)",
+      "category": "vowel",
+      "codepoints": [
+        "U+1A18"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/-u/",
+      "mnemonic": "Lower dot turning inherent -a to -u."
+    },
+    {
+      "character_id": "bug_o",
+      "glyph": "ᨚ",
+      "romanization": "kecce' riolo (-o)",
+      "category": "vowel",
+      "codepoints": [
+        "U+1A1A"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/-o/",
+      "mnemonic": "Trailing mark turning vowel to -o."
+    }
+  ]
+}

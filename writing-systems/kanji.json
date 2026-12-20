@@ -1,0 +1,1665 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "kanji",
+  "script_name": "Essential Kanji",
+  "language_codes": [
+    "ja",
+    "ryu"
+  ],
+  "unicode_block": {
+    "start": "U+4E00",
+    "end": "U+91D1"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "kanji_ichi",
+      "glyph": "一",
+      "romanization": "ichi / hito-",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E00"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.5
+            },
+            {
+              "x": 0.84,
+              "y": 0.5
+            }
+          ]
+        }
+      ],
+      "ipa": "/itɕi/",
+      "mnemonic": "One crisp horizontal brush stroke."
+    },
+    {
+      "character_id": "kanji_ni",
+      "glyph": "二",
+      "romanization": "ni / futa-",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E8C"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.35
+            },
+            {
+              "x": 0.75,
+              "y": 0.35
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.7
+            },
+            {
+              "x": 0.84,
+              "y": 0.7
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɲi/",
+      "mnemonic": "Two horizontal lines stacked neatly."
+    },
+    {
+      "character_id": "kanji_san",
+      "glyph": "三",
+      "romanization": "san / mi-",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E09"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.28
+            },
+            {
+              "x": 0.76,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.74
+            },
+            {
+              "x": 0.84,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/saɴ/",
+      "mnemonic": "Three horizontal lines of varying length."
+    },
+    {
+      "character_id": "kanji_shi",
+      "glyph": "四",
+      "romanization": "shi / yon",
+      "category": "consonant",
+      "codepoints": [
+        "U+56DB"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.26
+            },
+            {
+              "x": 0.2,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.26
+            },
+            {
+              "x": 0.8,
+              "y": 0.26
+            },
+            {
+              "x": 0.8,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.42,
+              "y": 0.28
+            },
+            {
+              "x": 0.4,
+              "y": 0.5
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.58,
+              "y": 0.28
+            },
+            {
+              "x": 0.58,
+              "y": 0.54
+            },
+            {
+              "x": 0.72,
+              "y": 0.54
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.76
+            },
+            {
+              "x": 0.8,
+              "y": 0.76
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɕi/",
+      "mnemonic": "Enclosed four-cornered window frame."
+    },
+    {
+      "character_id": "kanji_go",
+      "glyph": "五",
+      "romanization": "go / itsu-",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E94"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.42,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.48
+            },
+            {
+              "x": 0.68,
+              "y": 0.48
+            },
+            {
+              "x": 0.66,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.76
+            },
+            {
+              "x": 0.84,
+              "y": 0.76
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡo/",
+      "mnemonic": "Four brisk strokes forming five."
+    },
+    {
+      "character_id": "kanji_hi",
+      "glyph": "日",
+      "romanization": "nichi / hi",
+      "category": "consonant",
+      "codepoints": [
+        "U+65E5"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.2
+            },
+            {
+              "x": 0.72,
+              "y": 0.2
+            },
+            {
+              "x": 0.72,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.72,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɲitɕi/",
+      "mnemonic": "Solar box for sun and day."
+    },
+    {
+      "character_id": "kanji_tsuki",
+      "glyph": "月",
+      "romanization": "getsu / tsuki",
+      "category": "consonant",
+      "codepoints": [
+        "U+6708"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.18
+            },
+            {
+              "x": 0.34,
+              "y": 0.56
+            },
+            {
+              "x": 0.24,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.84
+            },
+            {
+              "x": 0.62,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.4
+            },
+            {
+              "x": 0.72,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.6
+            },
+            {
+              "x": 0.72,
+              "y": 0.6
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡetsu/",
+      "mnemonic": "Lunar crescent with inner rungs."
+    },
+    {
+      "character_id": "kanji_hi_fire",
+      "glyph": "火",
+      "romanization": "ka / hi",
+      "category": "consonant",
+      "codepoints": [
+        "U+706B"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.36
+            },
+            {
+              "x": 0.22,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.34
+            },
+            {
+              "x": 0.6,
+              "y": 0.48
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.16
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/ka/",
+      "mnemonic": "Flickering flame with two sparks."
+    },
+    {
+      "character_id": "kanji_mizu",
+      "glyph": "水",
+      "romanization": "sui / mizu",
+      "category": "consonant",
+      "codepoints": [
+        "U+6C34"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.84
+            },
+            {
+              "x": 0.4,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.4
+            },
+            {
+              "x": 0.38,
+              "y": 0.4
+            },
+            {
+              "x": 0.2,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.78,
+              "y": 0.32
+            },
+            {
+              "x": 0.56,
+              "y": 0.48
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.48
+            },
+            {
+              "x": 0.84,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/sui/",
+      "mnemonic": "Splashing water beside a central stream."
+    },
+    {
+      "character_id": "kanji_ki",
+      "glyph": "木",
+      "romanization": "moku / ki",
+      "category": "consonant",
+      "codepoints": [
+        "U+6728"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.4
+            },
+            {
+              "x": 0.8,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.4
+            },
+            {
+              "x": 0.2,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.4
+            },
+            {
+              "x": 0.82,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/moku/",
+      "mnemonic": "Standing trunk with branches and roots."
+    },
+    {
+      "character_id": "kanji_kane",
+      "glyph": "金",
+      "romanization": "kin / kane",
+      "category": "consonant",
+      "codepoints": [
+        "U+91D1"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.18,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.82,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.42
+            },
+            {
+              "x": 0.68,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.58
+            },
+            {
+              "x": 0.76,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.42
+            },
+            {
+              "x": 0.5,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.64
+            },
+            {
+              "x": 0.38,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.64
+            },
+            {
+              "x": 0.6,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.82
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/kiɴ/",
+      "mnemonic": "Glinting gold nuggets buried under a roof."
+    },
+    {
+      "character_id": "kanji_tsuchi",
+      "glyph": "土",
+      "romanization": "do / tsuchi",
+      "category": "consonant",
+      "codepoints": [
+        "U+571F"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.46
+            },
+            {
+              "x": 0.74,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.18
+            },
+            {
+              "x": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.8
+            },
+            {
+              "x": 0.84,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/do/",
+      "mnemonic": "Cross rising above wide soil."
+    },
+    {
+      "character_id": "kanji_yama",
+      "glyph": "山",
+      "romanization": "san / yama",
+      "category": "consonant",
+      "codepoints": [
+        "U+5C71"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.18
+            },
+            {
+              "x": 0.5,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.42
+            },
+            {
+              "x": 0.22,
+              "y": 0.76
+            },
+            {
+              "x": 0.78,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.78,
+              "y": 0.4
+            },
+            {
+              "x": 0.78,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/saɴ/",
+      "mnemonic": "Three mountain peaks silhouetted."
+    },
+    {
+      "character_id": "kanji_kawa",
+      "glyph": "川",
+      "romanization": "sen / kawa",
+      "category": "consonant",
+      "codepoints": [
+        "U+5DDD"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.22
+            },
+            {
+              "x": 0.28,
+              "y": 0.6
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.18
+            },
+            {
+              "x": 0.74,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/kawa/",
+      "mnemonic": "Three parallel river currents flowing down."
+    },
+    {
+      "character_id": "kanji_ta",
+      "glyph": "田",
+      "romanization": "den / ta",
+      "category": "consonant",
+      "codepoints": [
+        "U+7530"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.22
+            },
+            {
+              "x": 0.22,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.22
+            },
+            {
+              "x": 0.78,
+              "y": 0.22
+            },
+            {
+              "x": 0.78,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.5
+            },
+            {
+              "x": 0.78,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.78
+            },
+            {
+              "x": 0.78,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ta/",
+      "mnemonic": "Grid paths dividing an irrigated rice field."
+    },
+    {
+      "character_id": "kanji_hito",
+      "glyph": "人",
+      "romanization": "jin / hito",
+      "category": "consonant",
+      "codepoints": [
+        "U+4EBA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.16
+            },
+            {
+              "x": 0.44,
+              "y": 0.48
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.44
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/çito/",
+      "mnemonic": "Two leaning strokes forming a walking figure."
+    },
+    {
+      "character_id": "kanji_kuchi",
+      "glyph": "口",
+      "romanization": "kō / kuchi",
+      "category": "consonant",
+      "codepoints": [
+        "U+53E3"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.26
+            },
+            {
+              "x": 0.24,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.26
+            },
+            {
+              "x": 0.76,
+              "y": 0.26
+            },
+            {
+              "x": 0.76,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.74
+            },
+            {
+              "x": 0.76,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/kutɕi/",
+      "mnemonic": "Open three-stroke square mouth."
+    },
+    {
+      "character_id": "kanji_me",
+      "glyph": "目",
+      "romanization": "moku / me",
+      "category": "consonant",
+      "codepoints": [
+        "U+76EE"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.18
+            },
+            {
+              "x": 0.28,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.38
+            },
+            {
+              "x": 0.72,
+              "y": 0.38
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.58
+            },
+            {
+              "x": 0.72,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.8
+            },
+            {
+              "x": 0.72,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/me/",
+      "mnemonic": "Turned eye with upper and lower eyelids."
+    },
+    {
+      "character_id": "kanji_mimi",
+      "glyph": "耳",
+      "romanization": "ji / mimi",
+      "category": "consonant",
+      "codepoints": [
+        "U+8033"
+      ],
+      "stroke_count": 6,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.22
+            },
+            {
+              "x": 0.82,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.22
+            },
+            {
+              "x": 0.34,
+              "y": 0.68
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.22
+            },
+            {
+              "x": 0.68,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.4
+            },
+            {
+              "x": 0.68,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.72
+            },
+            {
+              "x": 0.82,
+              "y": 0.72
+            }
+          ]
+        }
+      ],
+      "ipa": "/mimi/",
+      "mnemonic": "Outer ear rim framing two inner bars."
+    },
+    {
+      "character_id": "kanji_te",
+      "glyph": "手",
+      "romanization": "shu / te",
+      "category": "consonant",
+      "codepoints": [
+        "U+624B"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.18
+            },
+            {
+              "x": 0.26,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.4
+            },
+            {
+              "x": 0.78,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.58
+            },
+            {
+              "x": 0.84,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.84
+            },
+            {
+              "x": 0.4,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/te/",
+      "mnemonic": "Finger bars crossing an open palm."
+    },
+    {
+      "character_id": "kanji_dai",
+      "glyph": "大",
+      "romanization": "dai / ō(kii)",
+      "category": "consonant",
+      "codepoints": [
+        "U+5927"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.4
+            },
+            {
+              "x": 0.82,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.48
+            },
+            {
+              "x": 0.2,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.46
+            },
+            {
+              "x": 0.82,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/dai/",
+      "mnemonic": "Wide-armed figure standing tall."
+    },
+    {
+      "character_id": "kanji_shou",
+      "glyph": "小",
+      "romanization": "shō / chii(sai)",
+      "category": "consonant",
+      "codepoints": [
+        "U+5C0F"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.16
+            },
+            {
+              "x": 0.5,
+              "y": 0.82
+            },
+            {
+              "x": 0.4,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.38
+            },
+            {
+              "x": 0.2,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.38
+            },
+            {
+              "x": 0.82,
+              "y": 0.64
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɕoː/",
+      "mnemonic": "Small central hook flanked by tiny drops."
+    },
+    {
+      "character_id": "kanji_naka",
+      "glyph": "中",
+      "romanization": "chū / naka",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E2D"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.3
+            },
+            {
+              "x": 0.22,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.3
+            },
+            {
+              "x": 0.78,
+              "y": 0.3
+            },
+            {
+              "x": 0.78,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.64
+            },
+            {
+              "x": 0.64,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɕuː/",
+      "mnemonic": "Line passing cleanly through center box."
+    },
+    {
+      "character_id": "kanji_ue",
+      "glyph": "上",
+      "romanization": "jō / ue",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E0A"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.16
+            },
+            {
+              "x": 0.48,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.46
+            },
+            {
+              "x": 0.78,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.8
+            },
+            {
+              "x": 0.84,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/ue/",
+      "mnemonic": "Rising above the horizon."
+    },
+    {
+      "character_id": "kanji_shita",
+      "glyph": "下",
+      "romanization": "ka / shita",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E0B"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.22
+            },
+            {
+              "x": 0.84,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.22
+            },
+            {
+              "x": 0.48,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.44
+            },
+            {
+              "x": 0.76,
+              "y": 0.58
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɕita/",
+      "mnemonic": "Reaching underneath the horizon."
+    }
+  ]
+}

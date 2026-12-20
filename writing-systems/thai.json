@@ -1,0 +1,813 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "thai",
+  "script_name": "Thai Alphabet",
+  "language_codes": [
+    "th"
+  ],
+  "unicode_block": {
+    "start": "U+0E01",
+    "end": "U+0E48"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "th_ko",
+      "glyph": "ก",
+      "romanization": "ko kai",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E01"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/k/",
+      "mnemonic": "Classic beakless chicken ก (middle-class k)."
+    },
+    {
+      "character_id": "th_cho",
+      "glyph": "จ",
+      "romanization": "cho chan",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E08"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɕ/",
+      "mnemonic": "Plate จ (middle-class ch)."
+    },
+    {
+      "character_id": "th_do",
+      "glyph": "ด",
+      "romanization": "do dek",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E14"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/d/",
+      "mnemonic": "Child ด (inward loop d)."
+    },
+    {
+      "character_id": "th_to",
+      "glyph": "ต",
+      "romanization": "to tao",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E15"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/t/",
+      "mnemonic": "Turtle ต (notched crown d/t)."
+    },
+    {
+      "character_id": "th_bo",
+      "glyph": "บ",
+      "romanization": "bo baimai",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E1A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/b/",
+      "mnemonic": "Bowl leaf บ (b)."
+    },
+    {
+      "character_id": "th_po",
+      "glyph": "ป",
+      "romanization": "po pla",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E1B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/p/",
+      "mnemonic": "Fish tail ป (tall stem p)."
+    },
+    {
+      "character_id": "th_o",
+      "glyph": "อ",
+      "romanization": "o ang",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E2D"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʔ/",
+      "mnemonic": "Basin อ (glottal vowel carrier)."
+    },
+    {
+      "character_id": "th_kho",
+      "glyph": "ข",
+      "romanization": "kho khai",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E02"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/kʰ/",
+      "mnemonic": "High-class egg ข."
+    },
+    {
+      "character_id": "th_so",
+      "glyph": "ส",
+      "romanization": "so suea",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E2A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/s/",
+      "mnemonic": "High-class tiger ส."
+    },
+    {
+      "character_id": "th_no",
+      "glyph": "น",
+      "romanization": "no nu",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E19"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/n/",
+      "mnemonic": "Low-class mouse น."
+    },
+    {
+      "character_id": "th_mo",
+      "glyph": "ม",
+      "romanization": "mo ma",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E21"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/m/",
+      "mnemonic": "Low-class horse ม."
+    },
+    {
+      "character_id": "th_ro",
+      "glyph": "ร",
+      "romanization": "ro ruea",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E23"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/r/",
+      "mnemonic": "Boat ร."
+    },
+    {
+      "character_id": "th_lo",
+      "glyph": "ล",
+      "romanization": "lo ling",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E25"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/l/",
+      "mnemonic": "Monkey ล."
+    },
+    {
+      "character_id": "th_wo",
+      "glyph": "ว",
+      "romanization": "wo waen",
+      "category": "consonant",
+      "codepoints": [
+        "U+0E27"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/w/",
+      "mnemonic": "Ring ว."
+    },
+    {
+      "character_id": "th_aa",
+      "glyph": "า",
+      "romanization": "sara a:",
+      "category": "vowel",
+      "codepoints": [
+        "U+0E32"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/aː/",
+      "mnemonic": "Long vowel aa following consonant."
+    },
+    {
+      "character_id": "th_ii",
+      "glyph": "ี",
+      "romanization": "sara i:",
+      "category": "vowel",
+      "codepoints": [
+        "U+0E35"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/iː/",
+      "mnemonic": "Upper long vowel ii."
+    },
+    {
+      "character_id": "th_uu",
+      "glyph": "ู",
+      "romanization": "sara u:",
+      "category": "vowel",
+      "codepoints": [
+        "U+0E39"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/uː/",
+      "mnemonic": "Subscript long vowel uu."
+    },
+    {
+      "character_id": "th_ek",
+      "glyph": "่",
+      "romanization": "mai ek",
+      "category": "vowel",
+      "codepoints": [
+        "U+0E48"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/tone/",
+      "mnemonic": "Mai ek primary tone mark."
+    }
+  ]
+}

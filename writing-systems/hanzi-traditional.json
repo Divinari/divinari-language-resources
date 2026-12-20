@@ -1,0 +1,3752 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "hanzi-traditional",
+  "script_name": "Traditional Hanzi (Cantonese)",
+  "language_codes": [
+    "yue"
+  ],
+  "unicode_block": {
+    "start": "U+4E00",
+    "end": "U+98F2"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "yue_yi",
+      "glyph": "一",
+      "romanization": "jat1",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E00"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.5
+            },
+            {
+              "x": 0.84,
+              "y": 0.5
+            }
+          ]
+        }
+      ],
+      "ipa": "/jɐt˥/",
+      "mnemonic": "A single horizontal bar for one."
+    },
+    {
+      "character_id": "yue_er",
+      "glyph": "二",
+      "romanization": "ji6",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E8C"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.35
+            },
+            {
+              "x": 0.75,
+              "y": 0.35
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.7
+            },
+            {
+              "x": 0.84,
+              "y": 0.7
+            }
+          ]
+        }
+      ],
+      "ipa": "/ji˨/",
+      "mnemonic": "Two balanced horizontal strokes."
+    },
+    {
+      "character_id": "yue_san",
+      "glyph": "三",
+      "romanization": "saam1",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E09"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.28
+            },
+            {
+              "x": 0.76,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.74
+            },
+            {
+              "x": 0.84,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/saːm˥/",
+      "mnemonic": "Three tiered horizontals."
+    },
+    {
+      "character_id": "yue_si",
+      "glyph": "四",
+      "romanization": "sei3",
+      "category": "consonant",
+      "codepoints": [
+        "U+56DB"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.26
+            },
+            {
+              "x": 0.2,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.26
+            },
+            {
+              "x": 0.8,
+              "y": 0.26
+            },
+            {
+              "x": 0.8,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.42,
+              "y": 0.28
+            },
+            {
+              "x": 0.4,
+              "y": 0.5
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.58,
+              "y": 0.28
+            },
+            {
+              "x": 0.58,
+              "y": 0.54
+            },
+            {
+              "x": 0.72,
+              "y": 0.54
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.76
+            },
+            {
+              "x": 0.8,
+              "y": 0.76
+            }
+          ]
+        }
+      ],
+      "ipa": "/sei˧/",
+      "mnemonic": "Enclosed four-sided window."
+    },
+    {
+      "character_id": "yue_wu",
+      "glyph": "五",
+      "romanization": "ng5",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E94"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.42,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.48
+            },
+            {
+              "x": 0.68,
+              "y": 0.48
+            },
+            {
+              "x": 0.66,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.76
+            },
+            {
+              "x": 0.84,
+              "y": 0.76
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋ˩˧/",
+      "mnemonic": "Crossing core inside top and bottom lines."
+    },
+    {
+      "character_id": "yue_ri",
+      "glyph": "日",
+      "romanization": "jat6",
+      "category": "consonant",
+      "codepoints": [
+        "U+65E5"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.2
+            },
+            {
+              "x": 0.72,
+              "y": 0.2
+            },
+            {
+              "x": 0.72,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.72,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/jɐt˨/",
+      "mnemonic": "Solar frame for sun and day."
+    },
+    {
+      "character_id": "yue_yue",
+      "glyph": "月",
+      "romanization": "jyut6",
+      "category": "consonant",
+      "codepoints": [
+        "U+6708"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.18
+            },
+            {
+              "x": 0.34,
+              "y": 0.56
+            },
+            {
+              "x": 0.24,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.84
+            },
+            {
+              "x": 0.62,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.4
+            },
+            {
+              "x": 0.72,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.6
+            },
+            {
+              "x": 0.72,
+              "y": 0.6
+            }
+          ]
+        }
+      ],
+      "ipa": "/jyːt˨/",
+      "mnemonic": "Crescent moon and month."
+    },
+    {
+      "character_id": "yue_shui",
+      "glyph": "水",
+      "romanization": "seoi2",
+      "category": "consonant",
+      "codepoints": [
+        "U+6C34"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.84
+            },
+            {
+              "x": 0.4,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.4
+            },
+            {
+              "x": 0.38,
+              "y": 0.4
+            },
+            {
+              "x": 0.2,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.78,
+              "y": 0.32
+            },
+            {
+              "x": 0.56,
+              "y": 0.48
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.48
+            },
+            {
+              "x": 0.84,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/sɵy˧˥/",
+      "mnemonic": "Flowing stream and ripples."
+    },
+    {
+      "character_id": "yue_huo",
+      "glyph": "火",
+      "romanization": "fo2",
+      "category": "consonant",
+      "codepoints": [
+        "U+706B"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.36
+            },
+            {
+              "x": 0.22,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.34
+            },
+            {
+              "x": 0.6,
+              "y": 0.48
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.16
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/fɔ˧˥/",
+      "mnemonic": "Leaping flame with side sparks."
+    },
+    {
+      "character_id": "yue_shan",
+      "glyph": "山",
+      "romanization": "saan1",
+      "category": "consonant",
+      "codepoints": [
+        "U+5C71"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.18
+            },
+            {
+              "x": 0.5,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.42
+            },
+            {
+              "x": 0.22,
+              "y": 0.76
+            },
+            {
+              "x": 0.78,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.78,
+              "y": 0.4
+            },
+            {
+              "x": 0.78,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/saːn˥/",
+      "mnemonic": "Three mountain peaks standing tall."
+    },
+    {
+      "character_id": "yue_ren",
+      "glyph": "人",
+      "romanization": "jan4",
+      "category": "consonant",
+      "codepoints": [
+        "U+4EBA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.16
+            },
+            {
+              "x": 0.44,
+              "y": 0.48
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.44
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/jɐn˨˩/",
+      "mnemonic": "Two-stroke human figure."
+    },
+    {
+      "character_id": "yue_kou",
+      "glyph": "口",
+      "romanization": "hau2",
+      "category": "consonant",
+      "codepoints": [
+        "U+53E3"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.26
+            },
+            {
+              "x": 0.24,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.26
+            },
+            {
+              "x": 0.76,
+              "y": 0.26
+            },
+            {
+              "x": 0.76,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.74
+            },
+            {
+              "x": 0.76,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/hɐu˧˥/",
+      "mnemonic": "Three-stroke square mouth."
+    },
+    {
+      "character_id": "yue_shou",
+      "glyph": "手",
+      "romanization": "sau2",
+      "category": "consonant",
+      "codepoints": [
+        "U+624B"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.18
+            },
+            {
+              "x": 0.26,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.4
+            },
+            {
+              "x": 0.78,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.58
+            },
+            {
+              "x": 0.84,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.84
+            },
+            {
+              "x": 0.4,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/sɐu˧˥/",
+      "mnemonic": "Hand and hooked wrist."
+    },
+    {
+      "character_id": "yue_mu",
+      "glyph": "目",
+      "romanization": "muk6",
+      "category": "consonant",
+      "codepoints": [
+        "U+76EE"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.18
+            },
+            {
+              "x": 0.28,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.38
+            },
+            {
+              "x": 0.72,
+              "y": 0.38
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.58
+            },
+            {
+              "x": 0.72,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.8
+            },
+            {
+              "x": 0.72,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/mʊk˨/",
+      "mnemonic": "Upright eye radical."
+    },
+    {
+      "character_id": "yue_nv",
+      "glyph": "女",
+      "romanization": "neoi5",
+      "category": "consonant",
+      "codepoints": [
+        "U+5973"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.16
+            },
+            {
+              "x": 0.34,
+              "y": 0.52
+            },
+            {
+              "x": 0.72,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.66,
+              "y": 0.36
+            },
+            {
+              "x": 0.26,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.14,
+              "y": 0.38
+            },
+            {
+              "x": 0.86,
+              "y": 0.38
+            }
+          ]
+        }
+      ],
+      "ipa": "/nɵy˩˧/",
+      "mnemonic": "Three-stroke radical meaning woman/female."
+    },
+    {
+      "character_id": "yue_da",
+      "glyph": "大",
+      "romanization": "daai6",
+      "category": "consonant",
+      "codepoints": [
+        "U+5927"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.4
+            },
+            {
+              "x": 0.82,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.48
+            },
+            {
+              "x": 0.2,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.46
+            },
+            {
+              "x": 0.82,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/daːi˨/",
+      "mnemonic": "Arms spread wide for big."
+    },
+    {
+      "character_id": "yue_xiao",
+      "glyph": "小",
+      "romanization": "siu2",
+      "category": "consonant",
+      "codepoints": [
+        "U+5C0F"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.16
+            },
+            {
+              "x": 0.5,
+              "y": 0.82
+            },
+            {
+              "x": 0.4,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.38
+            },
+            {
+              "x": 0.2,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.38
+            },
+            {
+              "x": 0.82,
+              "y": 0.64
+            }
+          ]
+        }
+      ],
+      "ipa": "/siːu˧˥/",
+      "mnemonic": "Compact center hook with tiny side dots."
+    },
+    {
+      "character_id": "yue_zhong",
+      "glyph": "中",
+      "romanization": "zung1",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E2D"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.3
+            },
+            {
+              "x": 0.22,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.3
+            },
+            {
+              "x": 0.78,
+              "y": 0.3
+            },
+            {
+              "x": 0.78,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.64
+            },
+            {
+              "x": 0.64,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        }
+      ],
+      "ipa": "/tsʊŋ˥/",
+      "mnemonic": "Center spine bisecting the rectangle."
+    },
+    {
+      "character_id": "yue_shang",
+      "glyph": "上",
+      "romanization": "soeng6",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E0A"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.16
+            },
+            {
+              "x": 0.48,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.46
+            },
+            {
+              "x": 0.78,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.8
+            },
+            {
+              "x": 0.84,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/sœːŋ˨/",
+      "mnemonic": "Standing above the baseline."
+    },
+    {
+      "character_id": "yue_xia",
+      "glyph": "下",
+      "romanization": "haa6",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E0B"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.22
+            },
+            {
+              "x": 0.84,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.22
+            },
+            {
+              "x": 0.48,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.44
+            },
+            {
+              "x": 0.76,
+              "y": 0.58
+            }
+          ]
+        }
+      ],
+      "ipa": "/haː˨/",
+      "mnemonic": "Reaching below the top line."
+    },
+    {
+      "character_id": "yue_guo",
+      "glyph": "國",
+      "romanization": "gwok3",
+      "category": "consonant",
+      "codepoints": [
+        "U+570B"
+      ],
+      "stroke_count": 9,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.16
+            },
+            {
+              "x": 0.18,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.16
+            },
+            {
+              "x": 0.82,
+              "y": 0.16
+            },
+            {
+              "x": 0.82,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.34
+            },
+            {
+              "x": 0.72,
+              "y": 0.34
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.44
+            },
+            {
+              "x": 0.32,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.44
+            },
+            {
+              "x": 0.5,
+              "y": 0.44
+            },
+            {
+              "x": 0.5,
+              "y": 0.6
+            },
+            {
+              "x": 0.32,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.7
+            },
+            {
+              "x": 0.52,
+              "y": 0.7
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.58,
+              "y": 0.24
+            },
+            {
+              "x": 0.68,
+              "y": 0.74
+            },
+            {
+              "x": 0.76,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.72,
+              "y": 0.44
+            },
+            {
+              "x": 0.56,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 9,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.82
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/kwɔːk˧/",
+      "mnemonic": "Full enclosed border surrounding 惑 (land & defense)."
+    },
+    {
+      "character_id": "yue_men",
+      "glyph": "門",
+      "romanization": "mun4",
+      "category": "consonant",
+      "codepoints": [
+        "U+9580"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.18
+            },
+            {
+              "x": 0.2,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.18
+            },
+            {
+              "x": 0.42,
+              "y": 0.18
+            },
+            {
+              "x": 0.42,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.34
+            },
+            {
+              "x": 0.42,
+              "y": 0.34
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.5
+            },
+            {
+              "x": 0.42,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.58,
+              "y": 0.18
+            },
+            {
+              "x": 0.58,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.58,
+              "y": 0.18
+            },
+            {
+              "x": 0.8,
+              "y": 0.18
+            },
+            {
+              "x": 0.8,
+              "y": 0.84
+            },
+            {
+              "x": 0.7,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.58,
+              "y": 0.34
+            },
+            {
+              "x": 0.8,
+              "y": 0.34
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.58,
+              "y": 0.5
+            },
+            {
+              "x": 0.8,
+              "y": 0.5
+            }
+          ]
+        }
+      ],
+      "ipa": "/muːn˨˩/",
+      "mnemonic": "Twin carved wooden shutters framing a doorway."
+    },
+    {
+      "character_id": "yue_che",
+      "glyph": "車",
+      "romanization": "ce1",
+      "category": "consonant",
+      "codepoints": [
+        "U+8ECA"
+      ],
+      "stroke_count": 7,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.22
+            },
+            {
+              "x": 0.78,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.34
+            },
+            {
+              "x": 0.26,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.34
+            },
+            {
+              "x": 0.74,
+              "y": 0.34
+            },
+            {
+              "x": 0.74,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.47
+            },
+            {
+              "x": 0.74,
+              "y": 0.47
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.6
+            },
+            {
+              "x": 0.74,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.74
+            },
+            {
+              "x": 0.84,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        }
+      ],
+      "ipa": "/tsʰɛ˥/",
+      "mnemonic": "Top-down axle and carriage box of a vehicle."
+    },
+    {
+      "character_id": "yue_shu",
+      "glyph": "書",
+      "romanization": "syu1",
+      "category": "consonant",
+      "codepoints": [
+        "U+66F8"
+      ],
+      "stroke_count": 9,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.2
+            },
+            {
+              "x": 0.72,
+              "y": 0.2
+            },
+            {
+              "x": 0.68,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.32
+            },
+            {
+              "x": 0.84,
+              "y": 0.32
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.54
+            },
+            {
+              "x": 0.7,
+              "y": 0.54
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.12
+            },
+            {
+              "x": 0.5,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.64
+            },
+            {
+              "x": 0.28,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.64
+            },
+            {
+              "x": 0.72,
+              "y": 0.64
+            },
+            {
+              "x": 0.72,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.75
+            },
+            {
+              "x": 0.72,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 9,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.85
+            },
+            {
+              "x": 0.72,
+              "y": 0.85
+            }
+          ]
+        }
+      ],
+      "ipa": "/syː˥/",
+      "mnemonic": "Classic calligraphy brush poised over the sun-scroll."
+    },
+    {
+      "character_id": "yue_lai",
+      "glyph": "來",
+      "romanization": "loi4",
+      "category": "consonant",
+      "codepoints": [
+        "U+4F86"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.3
+            },
+            {
+              "x": 0.8,
+              "y": 0.3
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.36
+            },
+            {
+              "x": 0.22,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.44
+            },
+            {
+              "x": 0.42,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.36
+            },
+            {
+              "x": 0.58,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.44
+            },
+            {
+              "x": 0.78,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.54
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.54
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/lɔːi˨˩/",
+      "mnemonic": "Symmetric traditional grain stalk flanked by two 人."
+    },
+    {
+      "character_id": "yue_xin",
+      "glyph": "心",
+      "romanization": "sam1",
+      "category": "consonant",
+      "codepoints": [
+        "U+5FC3"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.48
+            },
+            {
+              "x": 0.16,
+              "y": 0.68
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.4
+            },
+            {
+              "x": 0.4,
+              "y": 0.76
+            },
+            {
+              "x": 0.72,
+              "y": 0.76
+            },
+            {
+              "x": 0.76,
+              "y": 0.62
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.32
+            },
+            {
+              "x": 0.56,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.4
+            },
+            {
+              "x": 0.86,
+              "y": 0.58
+            }
+          ]
+        }
+      ],
+      "ipa": "/sɐm˥/",
+      "mnemonic": "Heart cradle with three beats."
+    },
+    {
+      "character_id": "yue_ai",
+      "glyph": "愛",
+      "romanization": "oi3",
+      "category": "consonant",
+      "codepoints": [
+        "U+611B"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.14
+            },
+            {
+              "x": 0.28,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.68,
+              "y": 0.32
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.36
+            },
+            {
+              "x": 0.8,
+              "y": 0.36
+            },
+            {
+              "x": 0.74,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.46
+            },
+            {
+              "x": 0.38,
+              "y": 0.6
+            },
+            {
+              "x": 0.66,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.44
+            },
+            {
+              "x": 0.58,
+              "y": 0.54
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.42,
+              "y": 0.64
+            },
+            {
+              "x": 0.24,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.4,
+              "y": 0.7
+            },
+            {
+              "x": 0.66,
+              "y": 0.7
+            },
+            {
+              "x": 0.28,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.42,
+              "y": 0.74
+            },
+            {
+              "x": 0.8,
+              "y": 0.86
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɔːi˧/",
+      "mnemonic": "Full Traditional 愛 keeps 心 ('heart') right in the middle!"
+    },
+    {
+      "character_id": "yue_yan",
+      "glyph": "言",
+      "romanization": "jin4",
+      "category": "consonant",
+      "codepoints": [
+        "U+8A00"
+      ],
+      "stroke_count": 7,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.14
+            },
+            {
+              "x": 0.54,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.32
+            },
+            {
+              "x": 0.84,
+              "y": 0.32
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.56
+            },
+            {
+              "x": 0.72,
+              "y": 0.56
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.66
+            },
+            {
+              "x": 0.3,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.66
+            },
+            {
+              "x": 0.7,
+              "y": 0.66
+            },
+            {
+              "x": 0.7,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.84
+            },
+            {
+              "x": 0.7,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/jiːn˨˩/",
+      "mnemonic": "Classical speech radical."
+    },
+    {
+      "character_id": "yue_xue",
+      "glyph": "學",
+      "romanization": "hok6",
+      "category": "consonant",
+      "codepoints": [
+        "U+5B78"
+      ],
+      "stroke_count": 7,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.16
+            },
+            {
+              "x": 0.56,
+              "y": 0.34
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.16
+            },
+            {
+              "x": 0.24,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.64,
+              "y": 0.16
+            },
+            {
+              "x": 0.78,
+              "y": 0.16
+            },
+            {
+              "x": 0.76,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.46
+            },
+            {
+              "x": 0.82,
+              "y": 0.46
+            },
+            {
+              "x": 0.76,
+              "y": 0.54
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.56
+            },
+            {
+              "x": 0.64,
+              "y": 0.56
+            },
+            {
+              "x": 0.5,
+              "y": 0.66
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.66
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            },
+            {
+              "x": 0.4,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.72
+            },
+            {
+              "x": 0.82,
+              "y": 0.72
+            }
+          ]
+        }
+      ],
+      "ipa": "/hɔːk˨/",
+      "mnemonic": "Traditional two hands imparting wisdom beneath a hall."
+    },
+    {
+      "character_id": "yue_ting",
+      "glyph": "聽",
+      "romanization": "teng1",
+      "category": "consonant",
+      "codepoints": [
+        "U+807D"
+      ],
+      "stroke_count": 9,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.14,
+              "y": 0.24
+            },
+            {
+              "x": 0.44,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.24
+            },
+            {
+              "x": 0.2,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.24
+            },
+            {
+              "x": 0.38,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.52
+            },
+            {
+              "x": 0.38,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.84,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.66,
+              "y": 0.16
+            },
+            {
+              "x": 0.66,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.56
+            },
+            {
+              "x": 0.82,
+              "y": 0.56
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.82
+            },
+            {
+              "x": 0.46,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 9,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.7
+            },
+            {
+              "x": 0.64,
+              "y": 0.84
+            },
+            {
+              "x": 0.82,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʰɛːŋ˥/",
+      "mnemonic": "Traditional 聽 unites 耳 ('ear'), 壬, and 一心 ('whole heart')."
+    },
+    {
+      "character_id": "yue_guang",
+      "glyph": "廣",
+      "romanization": "gwong2",
+      "category": "diacritic",
+      "codepoints": [
+        "U+5EE3"
+      ],
+      "stroke_count": 9,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.14
+            },
+            {
+              "x": 0.54,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.26
+            },
+            {
+              "x": 0.82,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.26
+            },
+            {
+              "x": 0.22,
+              "y": 0.6
+            },
+            {
+              "x": 0.16,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.38
+            },
+            {
+              "x": 0.8,
+              "y": 0.38
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.52
+            },
+            {
+              "x": 0.78,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.56,
+              "y": 0.3
+            },
+            {
+              "x": 0.56,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.72
+            },
+            {
+              "x": 0.78,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.76
+            },
+            {
+              "x": 0.34,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 9,
+          "points": [
+            {
+              "x": 0.66,
+              "y": 0.76
+            },
+            {
+              "x": 0.78,
+              "y": 0.86
+            }
+          ]
+        }
+      ],
+      "ipa": "/kwɔːŋ˧˥/",
+      "mnemonic": "Broad pavilion roof above 黃 — initial of 廣東 (Guangdong)."
+    },
+    {
+      "character_id": "yue_dong",
+      "glyph": "東",
+      "romanization": "dung1",
+      "category": "diacritic",
+      "codepoints": [
+        "U+6771"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.34
+            },
+            {
+              "x": 0.26,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.34
+            },
+            {
+              "x": 0.74,
+              "y": 0.34
+            },
+            {
+              "x": 0.74,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.46
+            },
+            {
+              "x": 0.74,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.58
+            },
+            {
+              "x": 0.74,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.58
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.58
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʊŋ˥/",
+      "mnemonic": "Sun rising behind a tall tree in the East."
+    },
+    {
+      "character_id": "yue_hua",
+      "glyph": "話",
+      "romanization": "waa2",
+      "category": "diacritic",
+      "codepoints": [
+        "U+8A71"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.18
+            },
+            {
+              "x": 0.32,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.14,
+              "y": 0.4
+            },
+            {
+              "x": 0.32,
+              "y": 0.4
+            },
+            {
+              "x": 0.3,
+              "y": 0.78
+            },
+            {
+              "x": 0.4,
+              "y": 0.7
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.78,
+              "y": 0.18
+            },
+            {
+              "x": 0.46,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.44,
+              "y": 0.42
+            },
+            {
+              "x": 0.86,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.64,
+              "y": 0.24
+            },
+            {
+              "x": 0.64,
+              "y": 0.56
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.6
+            },
+            {
+              "x": 0.48,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.6
+            },
+            {
+              "x": 0.8,
+              "y": 0.6
+            },
+            {
+              "x": 0.8,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.82
+            },
+            {
+              "x": 0.8,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/waː˧˥/",
+      "mnemonic": "Speech + tongue meaning spoken language or words."
+    },
+    {
+      "character_id": "yue_yin",
+      "glyph": "飲",
+      "romanization": "jam2",
+      "category": "diacritic",
+      "codepoints": [
+        "U+98F2"
+      ],
+      "stroke_count": 9,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.16
+            },
+            {
+              "x": 0.16,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.22
+            },
+            {
+              "x": 0.46,
+              "y": 0.34
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.4
+            },
+            {
+              "x": 0.44,
+              "y": 0.4
+            },
+            {
+              "x": 0.42,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.4
+            },
+            {
+              "x": 0.22,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.82
+            },
+            {
+              "x": 0.44,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.64,
+              "y": 0.18
+            },
+            {
+              "x": 0.52,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0.32
+            },
+            {
+              "x": 0.84,
+              "y": 0.32
+            },
+            {
+              "x": 0.76,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.42
+            },
+            {
+              "x": 0.52,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 9,
+          "points": [
+            {
+              "x": 0.66,
+              "y": 0.56
+            },
+            {
+              "x": 0.84,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/jɐm˧˥/",
+      "mnemonic": "Food radical + leaning to drink (yum cha!)."
+    },
+    {
+      "character_id": "yue_shi",
+      "glyph": "食",
+      "romanization": "sik6",
+      "category": "diacritic",
+      "codepoints": [
+        "U+98DF"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.18,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.82,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.4
+            },
+            {
+              "x": 0.68,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.4
+            },
+            {
+              "x": 0.68,
+              "y": 0.4
+            },
+            {
+              "x": 0.66,
+              "y": 0.62
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.66,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.36
+            },
+            {
+              "x": 0.34,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.72,
+              "y": 0.62
+            },
+            {
+              "x": 0.56,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.64
+            },
+            {
+              "x": 0.8,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/sɪk˨/",
+      "mnemonic": "Primary Cantonese verb for 'to eat' (instead of 吃)."
+    },
+    {
+      "character_id": "yue_tai",
+      "glyph": "睇",
+      "romanization": "tai2",
+      "category": "diacritic",
+      "codepoints": [
+        "U+7747"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.22
+            },
+            {
+              "x": 0.18,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.22
+            },
+            {
+              "x": 0.36,
+              "y": 0.22
+            },
+            {
+              "x": 0.36,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.42
+            },
+            {
+              "x": 0.36,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.6
+            },
+            {
+              "x": 0.36,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.76
+            },
+            {
+              "x": 0.36,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.18
+            },
+            {
+              "x": 0.78,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.34
+            },
+            {
+              "x": 0.8,
+              "y": 0.34
+            },
+            {
+              "x": 0.78,
+              "y": 0.48
+            },
+            {
+              "x": 0.48,
+              "y": 0.48
+            },
+            {
+              "x": 0.48,
+              "y": 0.64
+            },
+            {
+              "x": 0.82,
+              "y": 0.64
+            },
+            {
+              "x": 0.78,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.64,
+              "y": 0.28
+            },
+            {
+              "x": 0.64,
+              "y": 0.86
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʰɐi˧˥/",
+      "mnemonic": "Eye + brother: everyday Cantonese verb 'to look / read / watch'."
+    },
+    {
+      "character_id": "yue_m",
+      "glyph": "唔",
+      "romanization": "m4",
+      "category": "diacritic",
+      "codepoints": [
+        "U+5514"
+      ],
+      "stroke_count": 9,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.3
+            },
+            {
+              "x": 0.16,
+              "y": 0.66
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.3
+            },
+            {
+              "x": 0.34,
+              "y": 0.3
+            },
+            {
+              "x": 0.34,
+              "y": 0.66
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.64
+            },
+            {
+              "x": 0.34,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.44,
+              "y": 0.22
+            },
+            {
+              "x": 0.82,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.62,
+              "y": 0.22
+            },
+            {
+              "x": 0.54,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.38
+            },
+            {
+              "x": 0.76,
+              "y": 0.38
+            },
+            {
+              "x": 0.74,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.4,
+              "y": 0.52
+            },
+            {
+              "x": 0.86,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.62
+            },
+            {
+              "x": 0.48,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 9,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.82
+            },
+            {
+              "x": 0.78,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/m̩˨˩/",
+      "mnemonic": "Mouth + 吾: Cantonese primary negative particle ('not / no')."
+    },
+    {
+      "character_id": "yue_hai",
+      "glyph": "係",
+      "romanization": "hai6",
+      "category": "diacritic",
+      "codepoints": [
+        "U+4FC2"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.16
+            },
+            {
+              "x": 0.16,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.36
+            },
+            {
+              "x": 0.28,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.78,
+              "y": 0.16
+            },
+            {
+              "x": 0.46,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.6,
+              "y": 0.26
+            },
+            {
+              "x": 0.46,
+              "y": 0.44
+            },
+            {
+              "x": 0.68,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.36
+            },
+            {
+              "x": 0.46,
+              "y": 0.58
+            },
+            {
+              "x": 0.78,
+              "y": 0.56
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.62,
+              "y": 0.56
+            },
+            {
+              "x": 0.62,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.68
+            },
+            {
+              "x": 0.38,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.68
+            },
+            {
+              "x": 0.84,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/hɐi˨/",
+      "mnemonic": "Cantonese copula verb ('to be: am / is / are')."
+    },
+    {
+      "character_id": "yue_keoi",
+      "glyph": "佢",
+      "romanization": "keoi5",
+      "category": "diacritic",
+      "codepoints": [
+        "U+4F62"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.16
+            },
+            {
+              "x": 0.16,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.36
+            },
+            {
+              "x": 0.28,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.24
+            },
+            {
+              "x": 0.82,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.42
+            },
+            {
+              "x": 0.76,
+              "y": 0.42
+            },
+            {
+              "x": 0.76,
+              "y": 0.58
+            },
+            {
+              "x": 0.48,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.24
+            },
+            {
+              "x": 0.46,
+              "y": 0.8
+            },
+            {
+              "x": 0.84,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/kʰɵy˩˧/",
+      "mnemonic": "Person radical + 巨: Cantonese third-person pronoun ('he / she / it')."
+    },
+    {
+      "character_id": "yue_ge",
+      "glyph": "嘅",
+      "romanization": "ge3",
+      "category": "diacritic",
+      "codepoints": [
+        "U+5605"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.14,
+              "y": 0.3
+            },
+            {
+              "x": 0.14,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.14,
+              "y": 0.3
+            },
+            {
+              "x": 0.28,
+              "y": 0.3
+            },
+            {
+              "x": 0.28,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.14,
+              "y": 0.62
+            },
+            {
+              "x": 0.28,
+              "y": 0.62
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.44,
+              "y": 0.2
+            },
+            {
+              "x": 0.52,
+              "y": 0.3
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.36,
+              "y": 0.32
+            },
+            {
+              "x": 0.56,
+              "y": 0.32
+            },
+            {
+              "x": 0.56,
+              "y": 0.54
+            },
+            {
+              "x": 0.36,
+              "y": 0.54
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.36,
+              "y": 0.32
+            },
+            {
+              "x": 0.36,
+              "y": 0.8
+            },
+            {
+              "x": 0.56,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.64,
+              "y": 0.26
+            },
+            {
+              "x": 0.84,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.26
+            },
+            {
+              "x": 0.62,
+              "y": 0.56
+            },
+            {
+              "x": 0.86,
+              "y": 0.56
+            },
+            {
+              "x": 0.6,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/kɛː˧/",
+      "mnemonic": "Mouth + 既: Cantonese possessive and sentence-final particle (like 的)."
+    }
+  ]
+}
