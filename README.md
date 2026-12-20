@@ -13,7 +13,7 @@
 
 ## Language Track Availability
 
-> **Important Note:** Presence of all **`129` clean-room language directories** under `languages/` (**`118` live Divinari app languages** — including **`37` Philippine**, `34` Asia-Pacific, `15` Indigenous Americas, and `32` Global & Classical tracks — plus **`11` community curation scaffolds** for additional Philippine regional/indigenous languages awaiting open-licensed lexical coverage) provides a standardized contribution structure and metadata file—it does **not** mean complete verified datasets already exist for every language. Initial `languages/*/metadata.json` records currently carry `status: "scaffold"` (`verified_entry_count: 0`) pending native-speaker provenance verification and curation.
+> **Important Note:** Presence of all **`144` clean-room language directories** under `languages/` (**`133` live Divinari app languages** — including **`37` Philippine**, `34` Asia-Pacific, `15` Indigenous Americas, and `32` Global & Classical tracks — plus **`11` community curation scaffolds** for additional Philippine regional/indigenous languages awaiting open-licensed lexical coverage) provides a standardized contribution structure and metadata file—it does **not** mean complete verified datasets already exist for every language. Initial `languages/*/metadata.json` records currently carry `status: "scaffold"` (`verified_entry_count: 0`) pending native-speaker provenance verification and curation.
 
 ---
 
@@ -38,7 +38,7 @@ Explore live interactive dictionaries, pronunciation audio, script tools, and re
 |---|---|
 | **Free Bilingual Dictionaries** | [Multilingual Dictionary](https://divinari.app/tools/dictionary/) • [English ↔ Ibanag](https://divinari.app/tools/dictionary/pairs/english-to-ibanag/) • [English ↔ Aklanon](https://divinari.app/tools/dictionary/pairs/english-to-aklanon/) • [English ↔ Ilocano](https://divinari.app/tools/dictionary/pairs/english-to-ilocano/) • [English ↔ Hiligaynon](https://divinari.app/tools/dictionary/pairs/english-to-hiligaynon/) |
 | **Featured Language Guides** | [Ibanag](https://divinari.app/languages/ibanag/) • [Bisayan / Visayan Languages Guide](https://divinari.app/blog/visayan-dialects/) • [Hebrew](https://divinari.app/languages/hebrew/) • [Swahili](https://divinari.app/languages/swahili/) • [Okinawan](https://divinari.app/languages/okinawan/) |
-| **Interactive Tools** | [Baybayin Script Converter](https://divinari.app/tools/baybayin/) • [68-Language Verb Explorer](https://divinari.app/tools/verbs/) • [Heritage Packs](https://divinari.app/heritage/) |
+| **Interactive Tools** | [Baybayin Script Converter](https://divinari.app/tools/baybayin/) • [83-Language Verb Explorer](https://divinari.app/tools/verbs/) • [Heritage Packs](https://divinari.app/heritage/) |
 
 ---
 
