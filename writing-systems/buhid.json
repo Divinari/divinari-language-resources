@@ -1,0 +1,915 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "buhid",
+  "script_name": "Buhid Script",
+  "language_codes": [
+    "bku"
+  ],
+  "unicode_block": {
+    "start": "U+1740",
+    "end": "U+1753"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "buhid_a",
+      "glyph": "ᝀ",
+      "romanization": "a",
+      "category": "vowel",
+      "codepoints": [
+        "U+1740"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/a/",
+      "mnemonic": "Independent vowel A in Buhid Mangyan script."
+    },
+    {
+      "character_id": "buhid_i",
+      "glyph": "ᝁ",
+      "romanization": "i",
+      "category": "vowel",
+      "codepoints": [
+        "U+1741"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.4
+            },
+            {
+              "x": 0.5,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/i/",
+      "mnemonic": "Independent vowel I (and E) in Buhid."
+    },
+    {
+      "character_id": "buhid_u",
+      "glyph": "ᝂ",
+      "romanization": "u",
+      "category": "vowel",
+      "codepoints": [
+        "U+1742"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/u/",
+      "mnemonic": "Independent vowel U (and O) in Buhid."
+    },
+    {
+      "character_id": "buhid_ka",
+      "glyph": "ᝃ",
+      "romanization": "ka",
+      "category": "consonant",
+      "codepoints": [
+        "U+1743"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/ka/",
+      "mnemonic": "Base syllable Ka (default vowel -a)."
+    },
+    {
+      "character_id": "buhid_ga",
+      "glyph": "ᝄ",
+      "romanization": "ga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1744"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.4
+            },
+            {
+              "x": 0.5,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡa/",
+      "mnemonic": "Base syllable Ga."
+    },
+    {
+      "character_id": "buhid_nga",
+      "glyph": "ᝅ",
+      "romanization": "nga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1745"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋa/",
+      "mnemonic": "Base syllable Nga (velar nasal)."
+    },
+    {
+      "character_id": "buhid_ta",
+      "glyph": "ᝆ",
+      "romanization": "ta",
+      "category": "consonant",
+      "codepoints": [
+        "U+1746"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/ta/",
+      "mnemonic": "Base syllable Ta."
+    },
+    {
+      "character_id": "buhid_da",
+      "glyph": "ᝇ",
+      "romanization": "da",
+      "category": "consonant",
+      "codepoints": [
+        "U+1747"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.4
+            },
+            {
+              "x": 0.5,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/da/",
+      "mnemonic": "Base syllable Da."
+    },
+    {
+      "character_id": "buhid_na",
+      "glyph": "ᝈ",
+      "romanization": "na",
+      "category": "consonant",
+      "codepoints": [
+        "U+1748"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/na/",
+      "mnemonic": "Base syllable Na."
+    },
+    {
+      "character_id": "buhid_pa",
+      "glyph": "ᝉ",
+      "romanization": "pa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1749"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/pa/",
+      "mnemonic": "Base syllable Pa."
+    },
+    {
+      "character_id": "buhid_ba",
+      "glyph": "ᝊ",
+      "romanization": "ba",
+      "category": "consonant",
+      "codepoints": [
+        "U+174A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.4
+            },
+            {
+              "x": 0.5,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ba/",
+      "mnemonic": "Base syllable Ba."
+    },
+    {
+      "character_id": "buhid_ma",
+      "glyph": "ᝋ",
+      "romanization": "ma",
+      "category": "consonant",
+      "codepoints": [
+        "U+174B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ma/",
+      "mnemonic": "Base syllable Ma."
+    },
+    {
+      "character_id": "buhid_ya",
+      "glyph": "ᝌ",
+      "romanization": "ya",
+      "category": "consonant",
+      "codepoints": [
+        "U+174C"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.4
+            },
+            {
+              "x": 0.5,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ja/",
+      "mnemonic": "Base syllable Ya."
+    },
+    {
+      "character_id": "buhid_ra",
+      "glyph": "ᝍ",
+      "romanization": "ra",
+      "category": "consonant",
+      "codepoints": [
+        "U+174D"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɾa/",
+      "mnemonic": "Base syllable Ra."
+    },
+    {
+      "character_id": "buhid_la",
+      "glyph": "ᝎ",
+      "romanization": "la",
+      "category": "consonant",
+      "codepoints": [
+        "U+174E"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/la/",
+      "mnemonic": "Base syllable La."
+    },
+    {
+      "character_id": "buhid_wa",
+      "glyph": "ᝏ",
+      "romanization": "wa",
+      "category": "consonant",
+      "codepoints": [
+        "U+174F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.4
+            },
+            {
+              "x": 0.5,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/wa/",
+      "mnemonic": "Base syllable Wa."
+    },
+    {
+      "character_id": "buhid_sa",
+      "glyph": "ᝐ",
+      "romanization": "sa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1750"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/sa/",
+      "mnemonic": "Base syllable Sa."
+    },
+    {
+      "character_id": "buhid_ha",
+      "glyph": "ᝑ",
+      "romanization": "ha",
+      "category": "consonant",
+      "codepoints": [
+        "U+1751"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ha/",
+      "mnemonic": "Base syllable Ha."
+    },
+    {
+      "character_id": "buhid_vowel_i",
+      "glyph": "ᝒ",
+      "romanization": "mark (-i/-e)",
+      "category": "vowel",
+      "codepoints": [
+        "U+1752"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.28
+            },
+            {
+              "x": 0.65,
+              "y": 0.28
+            }
+          ]
+        }
+      ],
+      "ipa": "/-i/",
+      "mnemonic": "Buhid vowel sign I shifting base -a to -i/-e."
+    },
+    {
+      "character_id": "buhid_vowel_u",
+      "glyph": "ᝓ",
+      "romanization": "mark (-u/-o)",
+      "category": "vowel",
+      "codepoints": [
+        "U+1753"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.28
+            },
+            {
+              "x": 0.65,
+              "y": 0.28
+            }
+          ]
+        }
+      ],
+      "ipa": "/-u/",
+      "mnemonic": "Buhid vowel sign U shifting base -a to -u/-o."
+    }
+  ]
+}

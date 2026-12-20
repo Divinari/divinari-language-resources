@@ -1,0 +1,915 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "hanunoo",
+  "script_name": "Hanunó'o Script",
+  "language_codes": [
+    "hnn"
+  ],
+  "unicode_block": {
+    "start": "U+1720",
+    "end": "U+1733"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "hanunoo_a",
+      "glyph": "ᜠ",
+      "romanization": "a",
+      "category": "vowel",
+      "codepoints": [
+        "U+1720"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/a/",
+      "mnemonic": "Independent vowel A in Hanunó'o Mangyan surat script."
+    },
+    {
+      "character_id": "hanunoo_i",
+      "glyph": "ᜡ",
+      "romanization": "i",
+      "category": "vowel",
+      "codepoints": [
+        "U+1721"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/i/",
+      "mnemonic": "Independent vowel I (and E) in Hanunó'o Mangyan."
+    },
+    {
+      "character_id": "hanunoo_u",
+      "glyph": "ᜢ",
+      "romanization": "u",
+      "category": "vowel",
+      "codepoints": [
+        "U+1722"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/u/",
+      "mnemonic": "Independent vowel U (and O) in Hanunó'o Mangyan."
+    },
+    {
+      "character_id": "hanunoo_ka",
+      "glyph": "ᜣ",
+      "romanization": "ka",
+      "category": "consonant",
+      "codepoints": [
+        "U+1723"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/ka/",
+      "mnemonic": "Base syllable Ka (default vowel a; add kudlit for ki/ku)."
+    },
+    {
+      "character_id": "hanunoo_ga",
+      "glyph": "ᜤ",
+      "romanization": "ga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1724"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡa/",
+      "mnemonic": "Base syllable Ga in Surat Mangyan."
+    },
+    {
+      "character_id": "hanunoo_nga",
+      "glyph": "ᜥ",
+      "romanization": "nga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1725"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋa/",
+      "mnemonic": "Base syllable Nga (velar nasal)."
+    },
+    {
+      "character_id": "hanunoo_ta",
+      "glyph": "ᜦ",
+      "romanization": "ta",
+      "category": "consonant",
+      "codepoints": [
+        "U+1726"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/ta/",
+      "mnemonic": "Base syllable Ta."
+    },
+    {
+      "character_id": "hanunoo_da",
+      "glyph": "ᜧ",
+      "romanization": "da",
+      "category": "consonant",
+      "codepoints": [
+        "U+1727"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/da/",
+      "mnemonic": "Base syllable Da."
+    },
+    {
+      "character_id": "hanunoo_na",
+      "glyph": "ᜨ",
+      "romanization": "na",
+      "category": "consonant",
+      "codepoints": [
+        "U+1728"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/na/",
+      "mnemonic": "Base syllable Na."
+    },
+    {
+      "character_id": "hanunoo_pa",
+      "glyph": "ᜩ",
+      "romanization": "pa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1729"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/pa/",
+      "mnemonic": "Base syllable Pa."
+    },
+    {
+      "character_id": "hanunoo_ba",
+      "glyph": "ᜪ",
+      "romanization": "ba",
+      "category": "consonant",
+      "codepoints": [
+        "U+172A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ba/",
+      "mnemonic": "Base syllable Ba."
+    },
+    {
+      "character_id": "hanunoo_ma",
+      "glyph": "ᜫ",
+      "romanization": "ma",
+      "category": "consonant",
+      "codepoints": [
+        "U+172B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ma/",
+      "mnemonic": "Base syllable Ma."
+    },
+    {
+      "character_id": "hanunoo_ya",
+      "glyph": "ᜬ",
+      "romanization": "ya",
+      "category": "consonant",
+      "codepoints": [
+        "U+172C"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ja/",
+      "mnemonic": "Base syllable Ya."
+    },
+    {
+      "character_id": "hanunoo_ra",
+      "glyph": "ᜭ",
+      "romanization": "ra",
+      "category": "consonant",
+      "codepoints": [
+        "U+172D"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɾa/",
+      "mnemonic": "Base syllable Ra."
+    },
+    {
+      "character_id": "hanunoo_la",
+      "glyph": "ᜮ",
+      "romanization": "la",
+      "category": "consonant",
+      "codepoints": [
+        "U+172E"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/la/",
+      "mnemonic": "Base syllable La."
+    },
+    {
+      "character_id": "hanunoo_wa",
+      "glyph": "ᜯ",
+      "romanization": "wa",
+      "category": "consonant",
+      "codepoints": [
+        "U+172F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/wa/",
+      "mnemonic": "Base syllable Wa."
+    },
+    {
+      "character_id": "hanunoo_sa",
+      "glyph": "ᜰ",
+      "romanization": "sa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1730"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/sa/",
+      "mnemonic": "Base syllable Sa."
+    },
+    {
+      "character_id": "hanunoo_ha",
+      "glyph": "ᜱ",
+      "romanization": "ha",
+      "category": "consonant",
+      "codepoints": [
+        "U+1731"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ha/",
+      "mnemonic": "Base syllable Ha."
+    },
+    {
+      "character_id": "hanunoo_kudlit_i",
+      "glyph": "ᜲ",
+      "romanization": "kudlit (-i/-e)",
+      "category": "diacritic",
+      "codepoints": [
+        "U+1732"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.28
+            },
+            {
+              "x": 0.65,
+              "y": 0.28
+            }
+          ]
+        }
+      ],
+      "ipa": "/-i/",
+      "mnemonic": "Upper diagonal kudlit (kulit) changing base -a vowel to -i/-e."
+    },
+    {
+      "character_id": "hanunoo_kudlit_u",
+      "glyph": "ᜳ",
+      "romanization": "kudlit (-u/-o)",
+      "category": "diacritic",
+      "codepoints": [
+        "U+1733"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.28
+            },
+            {
+              "x": 0.65,
+              "y": 0.28
+            }
+          ]
+        }
+      ],
+      "ipa": "/-u/",
+      "mnemonic": "Lower diagonal kudlit (kulit) changing base -a vowel to -u/-o."
+    }
+  ]
+}

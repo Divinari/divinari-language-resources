@@ -1,0 +1,827 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "tagbanwa",
+  "script_name": "Tagbanwa Script",
+  "language_codes": [
+    "tbw"
+  ],
+  "unicode_block": {
+    "start": "U+1760",
+    "end": "U+1773"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "tagbanwa_a",
+      "glyph": "ᝠ",
+      "romanization": "a",
+      "category": "vowel",
+      "codepoints": [
+        "U+1760"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/a/",
+      "mnemonic": "Independent vowel A in traditional Palawan Tagbanwa script."
+    },
+    {
+      "character_id": "tagbanwa_i",
+      "glyph": "ᝡ",
+      "romanization": "i",
+      "category": "vowel",
+      "codepoints": [
+        "U+1761"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/i/",
+      "mnemonic": "Independent vowel I (and E) in Tagbanwa."
+    },
+    {
+      "character_id": "tagbanwa_u",
+      "glyph": "ᝢ",
+      "romanization": "u",
+      "category": "vowel",
+      "codepoints": [
+        "U+1762"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/u/",
+      "mnemonic": "Independent vowel U (and O) in Tagbanwa."
+    },
+    {
+      "character_id": "tagbanwa_ka",
+      "glyph": "ᝣ",
+      "romanization": "ka",
+      "category": "consonant",
+      "codepoints": [
+        "U+1763"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/ka/",
+      "mnemonic": "Base syllable Ka."
+    },
+    {
+      "character_id": "tagbanwa_ga",
+      "glyph": "ᝤ",
+      "romanization": "ga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1764"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡa/",
+      "mnemonic": "Base syllable Ga."
+    },
+    {
+      "character_id": "tagbanwa_nga",
+      "glyph": "ᝥ",
+      "romanization": "nga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1765"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ŋa/",
+      "mnemonic": "Base syllable Nga."
+    },
+    {
+      "character_id": "tagbanwa_ta",
+      "glyph": "ᝦ",
+      "romanization": "ta",
+      "category": "consonant",
+      "codepoints": [
+        "U+1766"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/ta/",
+      "mnemonic": "Base syllable Ta."
+    },
+    {
+      "character_id": "tagbanwa_da",
+      "glyph": "ᝧ",
+      "romanization": "da",
+      "category": "consonant",
+      "codepoints": [
+        "U+1767"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/da/",
+      "mnemonic": "Base syllable Da."
+    },
+    {
+      "character_id": "tagbanwa_na",
+      "glyph": "ᝨ",
+      "romanization": "na",
+      "category": "consonant",
+      "codepoints": [
+        "U+1768"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/na/",
+      "mnemonic": "Base syllable Na."
+    },
+    {
+      "character_id": "tagbanwa_pa",
+      "glyph": "ᝩ",
+      "romanization": "pa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1769"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/pa/",
+      "mnemonic": "Base syllable Pa."
+    },
+    {
+      "character_id": "tagbanwa_ba",
+      "glyph": "ᝪ",
+      "romanization": "ba",
+      "category": "consonant",
+      "codepoints": [
+        "U+176A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ba/",
+      "mnemonic": "Base syllable Ba."
+    },
+    {
+      "character_id": "tagbanwa_ma",
+      "glyph": "ᝫ",
+      "romanization": "ma",
+      "category": "consonant",
+      "codepoints": [
+        "U+176B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ma/",
+      "mnemonic": "Base syllable Ma."
+    },
+    {
+      "character_id": "tagbanwa_ya",
+      "glyph": "ᝬ",
+      "romanization": "ya",
+      "category": "consonant",
+      "codepoints": [
+        "U+176C"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ja/",
+      "mnemonic": "Base syllable Ya."
+    },
+    {
+      "character_id": "tagbanwa_la",
+      "glyph": "ᝮ",
+      "romanization": "la",
+      "category": "consonant",
+      "codepoints": [
+        "U+176E"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            },
+            {
+              "x": 0.74,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/la/",
+      "mnemonic": "Base syllable La."
+    },
+    {
+      "character_id": "tagbanwa_wa",
+      "glyph": "ᝯ",
+      "romanization": "wa",
+      "category": "consonant",
+      "codepoints": [
+        "U+176F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/wa/",
+      "mnemonic": "Base syllable Wa."
+    },
+    {
+      "character_id": "tagbanwa_sa",
+      "glyph": "ᝰ",
+      "romanization": "sa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1770"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.76
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.56
+            },
+            {
+              "x": 0.68,
+              "y": 0.56
+            }
+          ]
+        }
+      ],
+      "ipa": "/sa/",
+      "mnemonic": "Base syllable Sa."
+    },
+    {
+      "character_id": "tagbanwa_ul_i",
+      "glyph": "ᝲ",
+      "romanization": "ulit (-i/-e)",
+      "category": "vowel",
+      "codepoints": [
+        "U+1772"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.28
+            },
+            {
+              "x": 0.65,
+              "y": 0.28
+            }
+          ]
+        }
+      ],
+      "ipa": "/-i/",
+      "mnemonic": "Left/upper ulit vowel mark turning base -a into -i/-e."
+    },
+    {
+      "character_id": "tagbanwa_ul_u",
+      "glyph": "ᝳ",
+      "romanization": "ulit (-u/-o)",
+      "category": "vowel",
+      "codepoints": [
+        "U+1773"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.28
+            },
+            {
+              "x": 0.65,
+              "y": 0.28
+            }
+          ]
+        }
+      ],
+      "ipa": "/-u/",
+      "mnemonic": "Right/lower ulit vowel mark turning base -a into -u/-o."
+    }
+  ]
+}

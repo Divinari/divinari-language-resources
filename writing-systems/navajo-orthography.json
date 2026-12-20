@@ -1,0 +1,1172 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "navajo-orthography",
+  "script_name": "Navajo Orthography",
+  "language_codes": [
+    "nv"
+  ],
+  "unicode_block": {
+    "start": "U+0020",
+    "end": "U+0301"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "nv_01",
+      "glyph": "Á á",
+      "romanization": "á",
+      "category": "vowel",
+      "codepoints": [
+        "U+00C1",
+        "U+0020",
+        "U+00E1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/á/",
+      "mnemonic": "High-tone open vowel."
+    },
+    {
+      "character_id": "nv_02",
+      "glyph": "É é",
+      "romanization": "é",
+      "category": "vowel",
+      "codepoints": [
+        "U+00C9",
+        "U+0020",
+        "U+00E9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/é/",
+      "mnemonic": "High-tone front vowel."
+    },
+    {
+      "character_id": "nv_03",
+      "glyph": "Í í",
+      "romanization": "í",
+      "category": "vowel",
+      "codepoints": [
+        "U+00CD",
+        "U+0020",
+        "U+00ED"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/í/",
+      "mnemonic": "High-tone close vowel."
+    },
+    {
+      "character_id": "nv_04",
+      "glyph": "Ó ó",
+      "romanization": "ó",
+      "category": "vowel",
+      "codepoints": [
+        "U+00D3",
+        "U+0020",
+        "U+00F3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ó/",
+      "mnemonic": "High-tone rounded vowel."
+    },
+    {
+      "character_id": "nv_05",
+      "glyph": "Ą ą",
+      "romanization": "ą",
+      "category": "vowel",
+      "codepoints": [
+        "U+0104",
+        "U+0020",
+        "U+0105"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ã/",
+      "mnemonic": "Nasalized a."
+    },
+    {
+      "character_id": "nv_06",
+      "glyph": "Ę ę",
+      "romanization": "ę",
+      "category": "vowel",
+      "codepoints": [
+        "U+0118",
+        "U+0020",
+        "U+0119"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ẽ/",
+      "mnemonic": "Nasalized e."
+    },
+    {
+      "character_id": "nv_07",
+      "glyph": "Į į",
+      "romanization": "į",
+      "category": "vowel",
+      "codepoints": [
+        "U+012E",
+        "U+0020",
+        "U+012F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ĩ/",
+      "mnemonic": "Nasalized i."
+    },
+    {
+      "character_id": "nv_08",
+      "glyph": "Ǫ ǫ",
+      "romanization": "ǫ",
+      "category": "vowel",
+      "codepoints": [
+        "U+01EA",
+        "U+0020",
+        "U+01EB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/õ/",
+      "mnemonic": "Nasalized o."
+    },
+    {
+      "character_id": "nv_09",
+      "glyph": "Ą́ ą́",
+      "romanization": "ą́",
+      "category": "vowel",
+      "codepoints": [
+        "U+0104",
+        "U+0301",
+        "U+0020",
+        "U+0105",
+        "U+0301"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ã́/",
+      "mnemonic": "High-tone nasal a."
+    },
+    {
+      "character_id": "nv_10",
+      "glyph": "Ę́ ę́",
+      "romanization": "ę́",
+      "category": "vowel",
+      "codepoints": [
+        "U+0118",
+        "U+0301",
+        "U+0020",
+        "U+0119",
+        "U+0301"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ẽ́/",
+      "mnemonic": "High-tone nasal e."
+    },
+    {
+      "character_id": "nv_11",
+      "glyph": "Į́ į́",
+      "romanization": "į́",
+      "category": "vowel",
+      "codepoints": [
+        "U+012E",
+        "U+0301",
+        "U+0020",
+        "U+012F",
+        "U+0301"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ĩ́/",
+      "mnemonic": "High-tone nasal i."
+    },
+    {
+      "character_id": "nv_12",
+      "glyph": "Ǫ́ ǫ́",
+      "romanization": "ǫ́",
+      "category": "vowel",
+      "codepoints": [
+        "U+01EA",
+        "U+0301",
+        "U+0020",
+        "U+01EB",
+        "U+0301"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ṍ/",
+      "mnemonic": "High-tone nasal o."
+    },
+    {
+      "character_id": "nv_13",
+      "glyph": "Ł ł",
+      "romanization": "ł",
+      "category": "consonant",
+      "codepoints": [
+        "U+0141",
+        "U+0020",
+        "U+0142"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɬ/",
+      "mnemonic": "Voiceless alveolar lateral fricative."
+    },
+    {
+      "character_id": "nv_14_mark",
+      "glyph": "ʼ",
+      "romanization": "'",
+      "category": "consonant",
+      "codepoints": [
+        "U+02BC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʔ/",
+      "mnemonic": "Glottal stop closing or ejecting consonants."
+    },
+    {
+      "character_id": "nv_15_ch",
+      "glyph": "Chʼ",
+      "romanization": "chʼ",
+      "category": "consonant",
+      "codepoints": [
+        "U+0043",
+        "U+0068",
+        "U+02BC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʃʼ/",
+      "mnemonic": "Ejective affricate."
+    },
+    {
+      "character_id": "nv_16_dl",
+      "glyph": "Dl",
+      "romanization": "dl",
+      "category": "consonant",
+      "codepoints": [
+        "U+0044",
+        "U+006C"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬ/",
+      "mnemonic": "Alveolar lateral affricate."
+    },
+    {
+      "character_id": "nv_17_dz",
+      "glyph": "Dz",
+      "romanization": "dz",
+      "category": "consonant",
+      "codepoints": [
+        "U+0044",
+        "U+007A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/dz/",
+      "mnemonic": "Voiced alveolar affricate."
+    },
+    {
+      "character_id": "nv_18_gh",
+      "glyph": "Gh",
+      "romanization": "gh",
+      "category": "consonant",
+      "codepoints": [
+        "U+0047",
+        "U+0068"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɣ/",
+      "mnemonic": "Voiced velar fricative."
+    },
+    {
+      "character_id": "nv_19_k",
+      "glyph": "Kʼ",
+      "romanization": "kʼ",
+      "category": "consonant",
+      "codepoints": [
+        "U+004B",
+        "U+02BC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/kʼ/",
+      "mnemonic": "Ejective velar stop."
+    },
+    {
+      "character_id": "nv_20_sh",
+      "glyph": "Sh",
+      "romanization": "sh",
+      "category": "consonant",
+      "codepoints": [
+        "U+0053",
+        "U+0068"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʃ/",
+      "mnemonic": "Voiceless postalveolar fricative."
+    },
+    {
+      "character_id": "nv_21_t",
+      "glyph": "Tł",
+      "romanization": "tł",
+      "category": "consonant",
+      "codepoints": [
+        "U+0054",
+        "U+0142"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬʰ/",
+      "mnemonic": "Aspirated lateral affricate."
+    },
+    {
+      "character_id": "nv_22_t",
+      "glyph": "Tłʼ",
+      "romanization": "tłʼ",
+      "category": "consonant",
+      "codepoints": [
+        "U+0054",
+        "U+0142",
+        "U+02BC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬʼ/",
+      "mnemonic": "Ejective lateral affricate."
+    },
+    {
+      "character_id": "nv_23_ts",
+      "glyph": "Tsʼ",
+      "romanization": "tsʼ",
+      "category": "consonant",
+      "codepoints": [
+        "U+0054",
+        "U+0073",
+        "U+02BC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/tsʼ/",
+      "mnemonic": "Ejective alveolar affricate."
+    },
+    {
+      "character_id": "nv_24_zh",
+      "glyph": "Zh",
+      "romanization": "zh",
+      "category": "consonant",
+      "codepoints": [
+        "U+005A",
+        "U+0068"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʒ/",
+      "mnemonic": "Voiced postalveolar fricative."
+    }
+  ]
+}

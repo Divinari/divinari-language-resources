@@ -1,0 +1,759 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "khmer",
+  "script_name": "Khmer Script",
+  "language_codes": [
+    "km"
+  ],
+  "unicode_block": {
+    "start": "U+1780",
+    "end": "U+17B7"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "km_ka",
+      "glyph": "ក",
+      "romanization": "ka",
+      "category": "syllable",
+      "codepoints": [
+        "U+1780"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/kɑː/",
+      "mnemonic": "First Khmer A-series consonant Ka."
+    },
+    {
+      "character_id": "km_kha",
+      "glyph": "ខ",
+      "romanization": "kha",
+      "category": "syllable",
+      "codepoints": [
+        "U+1781"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/kʰɑː/",
+      "mnemonic": "Aspirated Kha."
+    },
+    {
+      "character_id": "km_ca",
+      "glyph": "ច",
+      "romanization": "ca",
+      "category": "syllable",
+      "codepoints": [
+        "U+1785"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/cɑː/",
+      "mnemonic": "Palatal Ca."
+    },
+    {
+      "character_id": "km_da",
+      "glyph": "ដ",
+      "romanization": "da",
+      "category": "syllable",
+      "codepoints": [
+        "U+178A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɗɑː/",
+      "mnemonic": "Implosive Da."
+    },
+    {
+      "character_id": "km_ta",
+      "glyph": "ត",
+      "romanization": "ta",
+      "category": "syllable",
+      "codepoints": [
+        "U+178F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɑː/",
+      "mnemonic": "Unaspirated Ta."
+    },
+    {
+      "character_id": "km_ba",
+      "glyph": "ប",
+      "romanization": "ba",
+      "category": "syllable",
+      "codepoints": [
+        "U+1794"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɓɑː/",
+      "mnemonic": "Implosive Ba."
+    },
+    {
+      "character_id": "km_sa",
+      "glyph": "ស",
+      "romanization": "sa",
+      "category": "syllable",
+      "codepoints": [
+        "U+179F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/sɑː/",
+      "mnemonic": "Sibilant Sa."
+    },
+    {
+      "character_id": "km_ha",
+      "glyph": "ហ",
+      "romanization": "ha",
+      "category": "syllable",
+      "codepoints": [
+        "U+17A0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/hɑː/",
+      "mnemonic": "Aspirate Ha."
+    },
+    {
+      "character_id": "km_qa",
+      "glyph": "អ",
+      "romanization": "qa",
+      "category": "syllable",
+      "codepoints": [
+        "U+17A2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʔɑː/",
+      "mnemonic": "Glottal base vowel carrier."
+    },
+    {
+      "character_id": "km_ko",
+      "glyph": "គ",
+      "romanization": "ko",
+      "category": "syllable",
+      "codepoints": [
+        "U+1782"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/kɔː/",
+      "mnemonic": "O-series Ko."
+    },
+    {
+      "character_id": "km_no",
+      "glyph": "ន",
+      "romanization": "no",
+      "category": "syllable",
+      "codepoints": [
+        "U+1793"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/nɔː/",
+      "mnemonic": "O-series No."
+    },
+    {
+      "character_id": "km_mo",
+      "glyph": "ម",
+      "romanization": "mo",
+      "category": "syllable",
+      "codepoints": [
+        "U+1798"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/mɔː/",
+      "mnemonic": "O-series Mo."
+    },
+    {
+      "character_id": "km_ro",
+      "glyph": "រ",
+      "romanization": "ro",
+      "category": "syllable",
+      "codepoints": [
+        "U+179A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/rɔː/",
+      "mnemonic": "O-series Ro."
+    },
+    {
+      "character_id": "km_lo",
+      "glyph": "ល",
+      "romanization": "lo",
+      "category": "syllable",
+      "codepoints": [
+        "U+179B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/lɔː/",
+      "mnemonic": "O-series Lo."
+    },
+    {
+      "character_id": "km_aa",
+      "glyph": "ា",
+      "romanization": "aa",
+      "category": "vowel",
+      "codepoints": [
+        "U+17B6"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/aː/ia/",
+      "mnemonic": "Trailing long vowel aa."
+    },
+    {
+      "character_id": "km_i",
+      "glyph": "ិ",
+      "romanization": "e / i",
+      "category": "vowel",
+      "codepoints": [
+        "U+17B7"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/e/i/",
+      "mnemonic": "Upper dependent vowel."
+    }
+  ]
+}

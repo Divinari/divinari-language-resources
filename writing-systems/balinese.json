@@ -1,0 +1,703 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "balinese",
+  "script_name": "Aksara Bali",
+  "language_codes": [
+    "ban"
+  ],
+  "unicode_block": {
+    "start": "U+1B13",
+    "end": "U+1B38"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "ban_ha",
+      "glyph": "ᬳ",
+      "romanization": "ha",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B33"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ha/",
+      "mnemonic": "Opening Aksara Bali consonant Ha."
+    },
+    {
+      "character_id": "ban_na",
+      "glyph": "ᬦ",
+      "romanization": "na",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B26"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/na/",
+      "mnemonic": "Balinese Na."
+    },
+    {
+      "character_id": "ban_ca",
+      "glyph": "ᬘ",
+      "romanization": "ca",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B18"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʃa/",
+      "mnemonic": "Balinese Ca."
+    },
+    {
+      "character_id": "ban_ra",
+      "glyph": "ᬭ",
+      "romanization": "ra",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B2D"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/ra/",
+      "mnemonic": "Balinese Ra."
+    },
+    {
+      "character_id": "ban_ka",
+      "glyph": "ᬓ",
+      "romanization": "ka",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B13"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ka/",
+      "mnemonic": "Balinese Ka."
+    },
+    {
+      "character_id": "ban_da",
+      "glyph": "ᬤ",
+      "romanization": "da",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B24"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/da/",
+      "mnemonic": "Balinese Da."
+    },
+    {
+      "character_id": "ban_ta",
+      "glyph": "ᬢ",
+      "romanization": "ta",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B22"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/ta/",
+      "mnemonic": "Balinese Ta."
+    },
+    {
+      "character_id": "ban_sa",
+      "glyph": "ᬲ",
+      "romanization": "sa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B32"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/sa/",
+      "mnemonic": "Balinese Sa."
+    },
+    {
+      "character_id": "ban_wa",
+      "glyph": "ᬯ",
+      "romanization": "wa",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B2F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/wa/",
+      "mnemonic": "Balinese Wa."
+    },
+    {
+      "character_id": "ban_la",
+      "glyph": "ᬮ",
+      "romanization": "la",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B2E"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/la/",
+      "mnemonic": "Balinese La."
+    },
+    {
+      "character_id": "ban_ma",
+      "glyph": "ᬫ",
+      "romanization": "ma",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B2B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.32
+            },
+            {
+              "x": 0.65,
+              "y": 0.32
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            },
+            {
+              "x": 0.32,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.22
+            },
+            {
+              "x": 0.52,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ma/",
+      "mnemonic": "Balinese Ma."
+    },
+    {
+      "character_id": "ban_ga",
+      "glyph": "ᬕ",
+      "romanization": "ga",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B15"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.3
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.74,
+              "y": 0.38
+            },
+            {
+              "x": 0.52,
+              "y": 0.72
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.48
+            }
+          ]
+        }
+      ],
+      "ipa": "/ga/",
+      "mnemonic": "Balinese Ga."
+    },
+    {
+      "character_id": "ban_ba",
+      "glyph": "ᬩ",
+      "romanization": "ba",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B29"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.75
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.75
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.54
+            },
+            {
+              "x": 0.68,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/ba/",
+      "mnemonic": "Balinese Ba (as in Bali)."
+    },
+    {
+      "character_id": "ban_ulu",
+      "glyph": "ᬶ",
+      "romanization": "ulu (-i)",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B36"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/-i/",
+      "mnemonic": "Top ring vowel sign (-i)."
+    },
+    {
+      "character_id": "ban_suku",
+      "glyph": "ᬸ",
+      "romanization": "suku (-u)",
+      "category": "consonant",
+      "codepoints": [
+        "U+1B38"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.35,
+              "y": 0.25
+            },
+            {
+              "x": 0.65,
+              "y": 0.25
+            }
+          ]
+        }
+      ],
+      "ipa": "/-u/",
+      "mnemonic": "Lower hook vowel sign (-u)."
+    }
+  ]
+}

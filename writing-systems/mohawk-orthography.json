@@ -1,0 +1,591 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "mohawk-orthography",
+  "script_name": "Mohawk Orthography",
+  "language_codes": [
+    "moh"
+  ],
+  "unicode_block": {
+    "start": "U+0020",
+    "end": "U+02BC"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "moh_01",
+      "glyph": "Á á",
+      "romanization": "á",
+      "category": "diacritic",
+      "codepoints": [
+        "U+00C1",
+        "U+0020",
+        "U+00E1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/á/",
+      "mnemonic": "High or level accented a."
+    },
+    {
+      "character_id": "moh_02",
+      "glyph": "É é",
+      "romanization": "é",
+      "category": "diacritic",
+      "codepoints": [
+        "U+00C9",
+        "U+0020",
+        "U+00E9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/é/",
+      "mnemonic": "High or level accented e."
+    },
+    {
+      "character_id": "moh_03",
+      "glyph": "Í í",
+      "romanization": "í",
+      "category": "diacritic",
+      "codepoints": [
+        "U+00CD",
+        "U+0020",
+        "U+00ED"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/í/",
+      "mnemonic": "High or level accented i."
+    },
+    {
+      "character_id": "moh_04",
+      "glyph": "Ó ó",
+      "romanization": "ó",
+      "category": "diacritic",
+      "codepoints": [
+        "U+00D3",
+        "U+0020",
+        "U+00F3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ó/",
+      "mnemonic": "High or level accented o."
+    },
+    {
+      "character_id": "moh_05",
+      "glyph": "À à",
+      "romanization": "à:",
+      "category": "consonant",
+      "codepoints": [
+        "U+00C0",
+        "U+0020",
+        "U+00E0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/âː/",
+      "mnemonic": "Falling pitch on lengthened vowel."
+    },
+    {
+      "character_id": "moh_06",
+      "glyph": "È è",
+      "romanization": "è:",
+      "category": "consonant",
+      "codepoints": [
+        "U+00C8",
+        "U+0020",
+        "U+00E8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/êː/",
+      "mnemonic": "Falling pitch on lengthened e."
+    },
+    {
+      "character_id": "moh_07",
+      "glyph": "Ì ì",
+      "romanization": "ì:",
+      "category": "consonant",
+      "codepoints": [
+        "U+00CC",
+        "U+0020",
+        "U+00EC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/îː/",
+      "mnemonic": "Falling pitch on lengthened i."
+    },
+    {
+      "character_id": "moh_08",
+      "glyph": "Ò ò",
+      "romanization": "ò:",
+      "category": "consonant",
+      "codepoints": [
+        "U+00D2",
+        "U+0020",
+        "U+00F2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ôː/",
+      "mnemonic": "Falling pitch on lengthened o."
+    },
+    {
+      "character_id": "moh_09_mark",
+      "glyph": "ʼ",
+      "romanization": "'",
+      "category": "consonant",
+      "codepoints": [
+        "U+02BC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʔ/",
+      "mnemonic": "Glottal stop closing preceding vowel or consonant."
+    },
+    {
+      "character_id": "moh_10_mark",
+      "glyph": ":",
+      "romanization": ":",
+      "category": "consonant",
+      "codepoints": [
+        "U+003A"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ː/",
+      "mnemonic": "Vowel lengthening marker."
+    },
+    {
+      "character_id": "moh_11_en",
+      "glyph": "En",
+      "romanization": "en",
+      "category": "consonant",
+      "codepoints": [
+        "U+0045",
+        "U+006E"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʌ̃/",
+      "mnemonic": "Nasalized mid front-central vowel."
+    },
+    {
+      "character_id": "moh_12_on",
+      "glyph": "On",
+      "romanization": "on",
+      "category": "consonant",
+      "codepoints": [
+        "U+004F",
+        "U+006E"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ũ/",
+      "mnemonic": "Nasalized rounded back vowel."
+    }
+  ]
+}
