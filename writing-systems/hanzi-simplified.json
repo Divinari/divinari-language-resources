@@ -1,0 +1,3130 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "hanzi-simplified",
+  "script_name": "Simplified Hanzi",
+  "language_codes": [
+    "zh"
+  ],
+  "unicode_block": {
+    "start": "U+4E00",
+    "end": "U+95E8"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "zh_yi",
+      "glyph": "一",
+      "romanization": "yī",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E00"
+      ],
+      "stroke_count": 1,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.5
+            },
+            {
+              "x": 0.84,
+              "y": 0.5
+            }
+          ]
+        }
+      ],
+      "ipa": "/i˥/",
+      "mnemonic": "A single horizon stroke representing one."
+    },
+    {
+      "character_id": "zh_er",
+      "glyph": "二",
+      "romanization": "èr",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E8C"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.35
+            },
+            {
+              "x": 0.75,
+              "y": 0.35
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.7
+            },
+            {
+              "x": 0.84,
+              "y": 0.7
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɑɻ˥˩/",
+      "mnemonic": "Two parallel bars standing for two."
+    },
+    {
+      "character_id": "zh_san",
+      "glyph": "三",
+      "romanization": "sān",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E09"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.28
+            },
+            {
+              "x": 0.76,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.5
+            },
+            {
+              "x": 0.7,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.74
+            },
+            {
+              "x": 0.84,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/san˥/",
+      "mnemonic": "Heaven, earth, and humanity in three horizontal bars."
+    },
+    {
+      "character_id": "zh_si",
+      "glyph": "四",
+      "romanization": "sì",
+      "category": "consonant",
+      "codepoints": [
+        "U+56DB"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.26
+            },
+            {
+              "x": 0.2,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.26
+            },
+            {
+              "x": 0.8,
+              "y": 0.26
+            },
+            {
+              "x": 0.8,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.42,
+              "y": 0.28
+            },
+            {
+              "x": 0.4,
+              "y": 0.5
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.58,
+              "y": 0.28
+            },
+            {
+              "x": 0.58,
+              "y": 0.54
+            },
+            {
+              "x": 0.72,
+              "y": 0.54
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.76
+            },
+            {
+              "x": 0.8,
+              "y": 0.76
+            }
+          ]
+        }
+      ],
+      "ipa": "/sz̩˥˩/",
+      "mnemonic": "An enclosed four-cornered window frame."
+    },
+    {
+      "character_id": "zh_wu",
+      "glyph": "五",
+      "romanization": "wǔ",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E94"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.42,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.48
+            },
+            {
+              "x": 0.68,
+              "y": 0.48
+            },
+            {
+              "x": 0.66,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.76
+            },
+            {
+              "x": 0.84,
+              "y": 0.76
+            }
+          ]
+        }
+      ],
+      "ipa": "/u˨˩˦/",
+      "mnemonic": "Crossing bars framed top and bottom for five."
+    },
+    {
+      "character_id": "zh_ri",
+      "glyph": "日",
+      "romanization": "rì",
+      "category": "consonant",
+      "codepoints": [
+        "U+65E5"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.2
+            },
+            {
+              "x": 0.28,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.2
+            },
+            {
+              "x": 0.72,
+              "y": 0.2
+            },
+            {
+              "x": 0.72,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.5
+            },
+            {
+              "x": 0.72,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɻʐ̩˥˩/",
+      "mnemonic": "Stylized solar disc framed as a glowing rectangle."
+    },
+    {
+      "character_id": "zh_yue",
+      "glyph": "月",
+      "romanization": "yuè",
+      "category": "consonant",
+      "codepoints": [
+        "U+6708"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.18
+            },
+            {
+              "x": 0.34,
+              "y": 0.56
+            },
+            {
+              "x": 0.24,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.84
+            },
+            {
+              "x": 0.62,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.4
+            },
+            {
+              "x": 0.72,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.6
+            },
+            {
+              "x": 0.72,
+              "y": 0.6
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɥɛ˥˩/",
+      "mnemonic": "Crescent moon with cloud bands inside."
+    },
+    {
+      "character_id": "zh_shui",
+      "glyph": "水",
+      "romanization": "shuǐ",
+      "category": "consonant",
+      "codepoints": [
+        "U+6C34"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.84
+            },
+            {
+              "x": 0.4,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.4
+            },
+            {
+              "x": 0.38,
+              "y": 0.4
+            },
+            {
+              "x": 0.2,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.78,
+              "y": 0.32
+            },
+            {
+              "x": 0.56,
+              "y": 0.48
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.48
+            },
+            {
+              "x": 0.84,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʂwei˨˩˦/",
+      "mnemonic": "Flowing river center stream with rippling banks."
+    },
+    {
+      "character_id": "zh_huo",
+      "glyph": "火",
+      "romanization": "huǒ",
+      "category": "consonant",
+      "codepoints": [
+        "U+706B"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.36
+            },
+            {
+              "x": 0.22,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.34
+            },
+            {
+              "x": 0.6,
+              "y": 0.48
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.16
+            },
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/xwɔ˨˩˦/",
+      "mnemonic": "Flickering sparks framing a rising flame."
+    },
+    {
+      "character_id": "zh_shan",
+      "glyph": "山",
+      "romanization": "shān",
+      "category": "consonant",
+      "codepoints": [
+        "U+5C71"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.18
+            },
+            {
+              "x": 0.5,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.42
+            },
+            {
+              "x": 0.22,
+              "y": 0.76
+            },
+            {
+              "x": 0.78,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.78,
+              "y": 0.4
+            },
+            {
+              "x": 0.78,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʂan˥/",
+      "mnemonic": "Three mountain peaks rising from a valley floor."
+    },
+    {
+      "character_id": "zh_ren",
+      "glyph": "人",
+      "romanization": "rén",
+      "category": "consonant",
+      "codepoints": [
+        "U+4EBA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.16
+            },
+            {
+              "x": 0.44,
+              "y": 0.48
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.44
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɻən˧˥/",
+      "mnemonic": "Two legs striding forward side by side."
+    },
+    {
+      "character_id": "zh_kou",
+      "glyph": "口",
+      "romanization": "kǒu",
+      "category": "consonant",
+      "codepoints": [
+        "U+53E3"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.26
+            },
+            {
+              "x": 0.24,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.26
+            },
+            {
+              "x": 0.76,
+              "y": 0.26
+            },
+            {
+              "x": 0.76,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.74
+            },
+            {
+              "x": 0.76,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/kʰou˨˩˦/",
+      "mnemonic": "An open square mouth."
+    },
+    {
+      "character_id": "zh_shou",
+      "glyph": "手",
+      "romanization": "shǒu",
+      "category": "consonant",
+      "codepoints": [
+        "U+624B"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.18
+            },
+            {
+              "x": 0.26,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.4
+            },
+            {
+              "x": 0.78,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.58
+            },
+            {
+              "x": 0.84,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.24
+            },
+            {
+              "x": 0.5,
+              "y": 0.84
+            },
+            {
+              "x": 0.4,
+              "y": 0.74
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʂou˨˩˦/",
+      "mnemonic": "Outspread palm and fingers curving into a wrist hook."
+    },
+    {
+      "character_id": "zh_mu",
+      "glyph": "目",
+      "romanization": "mù",
+      "category": "consonant",
+      "codepoints": [
+        "U+76EE"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.18
+            },
+            {
+              "x": 0.28,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.18
+            },
+            {
+              "x": 0.72,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.38
+            },
+            {
+              "x": 0.72,
+              "y": 0.38
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.58
+            },
+            {
+              "x": 0.72,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.8
+            },
+            {
+              "x": 0.72,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/mu˥˩/",
+      "mnemonic": "An upright eye turned vertically with iris bars."
+    },
+    {
+      "character_id": "zh_nv",
+      "glyph": "女",
+      "romanization": "nǚ",
+      "category": "consonant",
+      "codepoints": [
+        "U+5973"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.16
+            },
+            {
+              "x": 0.34,
+              "y": 0.52
+            },
+            {
+              "x": 0.72,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.66,
+              "y": 0.36
+            },
+            {
+              "x": 0.26,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.14,
+              "y": 0.38
+            },
+            {
+              "x": 0.86,
+              "y": 0.38
+            }
+          ]
+        }
+      ],
+      "ipa": "/ny˨˩˦/",
+      "mnemonic": "Graceful kneeling figure with crossed arms."
+    },
+    {
+      "character_id": "zh_da",
+      "glyph": "大",
+      "romanization": "dà",
+      "category": "consonant",
+      "codepoints": [
+        "U+5927"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.4
+            },
+            {
+              "x": 0.82,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.48
+            },
+            {
+              "x": 0.2,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.46
+            },
+            {
+              "x": 0.82,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/ta˥˩/",
+      "mnemonic": "A person stretching both arms wide to show size."
+    },
+    {
+      "character_id": "zh_xiao",
+      "glyph": "小",
+      "romanization": "xiǎo",
+      "category": "consonant",
+      "codepoints": [
+        "U+5C0F"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.16
+            },
+            {
+              "x": 0.5,
+              "y": 0.82
+            },
+            {
+              "x": 0.4,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.38
+            },
+            {
+              "x": 0.2,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.38
+            },
+            {
+              "x": 0.82,
+              "y": 0.64
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɕjau˨˩˦/",
+      "mnemonic": "Three tiny droplets clustered close together."
+    },
+    {
+      "character_id": "zh_zhong",
+      "glyph": "中",
+      "romanization": "zhōng",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E2D"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.3
+            },
+            {
+              "x": 0.22,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.3
+            },
+            {
+              "x": 0.78,
+              "y": 0.3
+            },
+            {
+              "x": 0.78,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.64
+            },
+            {
+              "x": 0.64,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʈʂʊŋ˥/",
+      "mnemonic": "A vertical shaft piercing cleanly through the center."
+    },
+    {
+      "character_id": "zh_shang",
+      "glyph": "上",
+      "romanization": "shàng",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E0A"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.16
+            },
+            {
+              "x": 0.48,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.46
+            },
+            {
+              "x": 0.78,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.8
+            },
+            {
+              "x": 0.84,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʂaŋ˥˩/",
+      "mnemonic": "Pointing upward above a flat horizon line."
+    },
+    {
+      "character_id": "zh_xia",
+      "glyph": "下",
+      "romanization": "xià",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E0B"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.22
+            },
+            {
+              "x": 0.84,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.22
+            },
+            {
+              "x": 0.48,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.44
+            },
+            {
+              "x": 0.76,
+              "y": 0.58
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɕja˥˩/",
+      "mnemonic": "Hanging down below a high horizon bar."
+    },
+    {
+      "character_id": "zh_tian",
+      "glyph": "天",
+      "romanization": "tiān",
+      "category": "consonant",
+      "codepoints": [
+        "U+5929"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.22
+            },
+            {
+              "x": 0.76,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.44
+            },
+            {
+              "x": 0.82,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.46,
+              "y": 0.54
+            },
+            {
+              "x": 0.18,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.48
+            },
+            {
+              "x": 0.82,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʰjɛn˥/",
+      "mnemonic": "Vast sky arching above a wide-armed figure."
+    },
+    {
+      "character_id": "zh_mu_tree",
+      "glyph": "木",
+      "romanization": "mù",
+      "category": "consonant",
+      "codepoints": [
+        "U+6728"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.4
+            },
+            {
+              "x": 0.8,
+              "y": 0.4
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.4
+            },
+            {
+              "x": 0.2,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.4
+            },
+            {
+              "x": 0.82,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/mu˥˩/",
+      "mnemonic": "Tree trunk, canopy crossbar, and descending roots."
+    },
+    {
+      "character_id": "zh_tu",
+      "glyph": "土",
+      "romanization": "tǔ",
+      "category": "consonant",
+      "codepoints": [
+        "U+571F"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.46
+            },
+            {
+              "x": 0.74,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.18
+            },
+            {
+              "x": 0.5,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.8
+            },
+            {
+              "x": 0.84,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʰu˨˩˦/",
+      "mnemonic": "A sprout rising upward out of rich soil."
+    },
+    {
+      "character_id": "zh_shi",
+      "glyph": "石",
+      "romanization": "shí",
+      "category": "consonant",
+      "codepoints": [
+        "U+77F3"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.24
+            },
+            {
+              "x": 0.82,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.44,
+              "y": 0.24
+            },
+            {
+              "x": 0.2,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.5
+            },
+            {
+              "x": 0.38,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.5
+            },
+            {
+              "x": 0.76,
+              "y": 0.5
+            },
+            {
+              "x": 0.76,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.8
+            },
+            {
+              "x": 0.76,
+              "y": 0.8
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʂʐ̩˧˥/",
+      "mnemonic": "A boulder resting beneath a cliff overhang."
+    },
+    {
+      "character_id": "zh_tian_field",
+      "glyph": "田",
+      "romanization": "tián",
+      "category": "consonant",
+      "codepoints": [
+        "U+7530"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.22
+            },
+            {
+              "x": 0.22,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.22
+            },
+            {
+              "x": 0.78,
+              "y": 0.22
+            },
+            {
+              "x": 0.78,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.5
+            },
+            {
+              "x": 0.78,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.5,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.78
+            },
+            {
+              "x": 0.78,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʰjɛn˧˥/",
+      "mnemonic": "Terraced farmland divided into four plots."
+    },
+    {
+      "character_id": "zh_lai",
+      "glyph": "来",
+      "romanization": "lái",
+      "category": "consonant",
+      "codepoints": [
+        "U+6765"
+      ],
+      "stroke_count": 7,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.24
+            },
+            {
+              "x": 0.74,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.32
+            },
+            {
+              "x": 0.36,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.7,
+              "y": 0.32
+            },
+            {
+              "x": 0.64,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.82,
+              "y": 0.52
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.2,
+              "y": 0.82
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.52
+            },
+            {
+              "x": 0.82,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/lai˧˥/",
+      "mnemonic": "Stalks of grain coming forth along the central stem."
+    },
+    {
+      "character_id": "zh_qu",
+      "glyph": "去",
+      "romanization": "qù",
+      "category": "consonant",
+      "codepoints": [
+        "U+53BB"
+      ],
+      "stroke_count": 5,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.3
+            },
+            {
+              "x": 0.76,
+              "y": 0.3
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.14
+            },
+            {
+              "x": 0.5,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.5
+            },
+            {
+              "x": 0.84,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.5
+            },
+            {
+              "x": 0.26,
+              "y": 0.78
+            },
+            {
+              "x": 0.72,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.66,
+              "y": 0.64
+            },
+            {
+              "x": 0.78,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɕʰy˥˩/",
+      "mnemonic": "Moving away from the threshold."
+    },
+    {
+      "character_id": "zh_chi",
+      "glyph": "吃",
+      "romanization": "chī",
+      "category": "consonant",
+      "codepoints": [
+        "U+5403"
+      ],
+      "stroke_count": 6,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.3
+            },
+            {
+              "x": 0.16,
+              "y": 0.66
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.3
+            },
+            {
+              "x": 0.34,
+              "y": 0.3
+            },
+            {
+              "x": 0.34,
+              "y": 0.66
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.64
+            },
+            {
+              "x": 0.34,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.56,
+              "y": 0.16
+            },
+            {
+              "x": 0.44,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.52,
+              "y": 0.3
+            },
+            {
+              "x": 0.82,
+              "y": 0.3
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.48
+            },
+            {
+              "x": 0.76,
+              "y": 0.48
+            },
+            {
+              "x": 0.48,
+              "y": 0.68
+            },
+            {
+              "x": 0.78,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʈʂʰʐ̩˥/",
+      "mnemonic": "Mouth radical on the left paired with eating."
+    },
+    {
+      "character_id": "zh_kan",
+      "glyph": "看",
+      "romanization": "kàn",
+      "category": "consonant",
+      "codepoints": [
+        "U+770B"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.66,
+              "y": 0.14
+            },
+            {
+              "x": 0.24,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.34
+            },
+            {
+              "x": 0.74,
+              "y": 0.34
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.48
+            },
+            {
+              "x": 0.84,
+              "y": 0.48
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.22,
+              "y": 0.74
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.56
+            },
+            {
+              "x": 0.38,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.56
+            },
+            {
+              "x": 0.74,
+              "y": 0.56
+            },
+            {
+              "x": 0.74,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.68
+            },
+            {
+              "x": 0.74,
+              "y": 0.68
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.84
+            },
+            {
+              "x": 0.74,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/kʰan˥˩/",
+      "mnemonic": "Shading a hand above the eye to look afar."
+    },
+    {
+      "character_id": "zh_ting",
+      "glyph": "听",
+      "romanization": "tīng",
+      "category": "consonant",
+      "codepoints": [
+        "U+542C"
+      ],
+      "stroke_count": 7,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.32
+            },
+            {
+              "x": 0.16,
+              "y": 0.66
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.32
+            },
+            {
+              "x": 0.34,
+              "y": 0.32
+            },
+            {
+              "x": 0.34,
+              "y": 0.66
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.64
+            },
+            {
+              "x": 0.34,
+              "y": 0.64
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.18
+            },
+            {
+              "x": 0.46,
+              "y": 0.3
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.28
+            },
+            {
+              "x": 0.42,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.46
+            },
+            {
+              "x": 0.84,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.46
+            },
+            {
+              "x": 0.68,
+              "y": 0.86
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʰiŋ˥/",
+      "mnemonic": "Mouth radical paired with attentive listening (Simplified)."
+    },
+    {
+      "character_id": "zh_jia",
+      "glyph": "家",
+      "romanization": "jiā",
+      "category": "consonant",
+      "codepoints": [
+        "U+5BB6"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.12
+            },
+            {
+              "x": 0.54,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.24
+            },
+            {
+              "x": 0.2,
+              "y": 0.38
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.24
+            },
+            {
+              "x": 0.8,
+              "y": 0.24
+            },
+            {
+              "x": 0.72,
+              "y": 0.36
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.42
+            },
+            {
+              "x": 0.74,
+              "y": 0.42
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.42
+            },
+            {
+              "x": 0.24,
+              "y": 0.58
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.5
+            },
+            {
+              "x": 0.56,
+              "y": 0.84
+            },
+            {
+              "x": 0.44,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.54,
+              "y": 0.58
+            },
+            {
+              "x": 0.22,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.56,
+              "y": 0.54
+            },
+            {
+              "x": 0.8,
+              "y": 0.78
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɕja˥/",
+      "mnemonic": "Shelter roof sheltering a household hearth."
+    },
+    {
+      "character_id": "zh_guo",
+      "glyph": "国",
+      "romanization": "guó",
+      "category": "consonant",
+      "codepoints": [
+        "U+56FD"
+      ],
+      "stroke_count": 8,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.16
+            },
+            {
+              "x": 0.2,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.16
+            },
+            {
+              "x": 0.8,
+              "y": 0.16
+            },
+            {
+              "x": 0.8,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.34
+            },
+            {
+              "x": 0.68,
+              "y": 0.34
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.5
+            },
+            {
+              "x": 0.66,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.34
+            },
+            {
+              "x": 0.5,
+              "y": 0.7
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.7
+            },
+            {
+              "x": 0.72,
+              "y": 0.7
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.62,
+              "y": 0.56
+            },
+            {
+              "x": 0.7,
+              "y": 0.66
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.82
+            },
+            {
+              "x": 0.8,
+              "y": 0.82
+            }
+          ]
+        }
+      ],
+      "ipa": "/kwɔ˧˥/",
+      "mnemonic": "Jade treasure guarded inside territorial borders."
+    },
+    {
+      "character_id": "zh_men",
+      "glyph": "门",
+      "romanization": "mén",
+      "category": "consonant",
+      "codepoints": [
+        "U+95E8"
+      ],
+      "stroke_count": 3,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.16
+            },
+            {
+              "x": 0.34,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.24,
+              "y": 0.3
+            },
+            {
+              "x": 0.24,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.42,
+              "y": 0.22
+            },
+            {
+              "x": 0.78,
+              "y": 0.22
+            },
+            {
+              "x": 0.78,
+              "y": 0.84
+            },
+            {
+              "x": 0.66,
+              "y": 0.76
+            }
+          ]
+        }
+      ],
+      "ipa": "/mən˧˥/",
+      "mnemonic": "Twin swinging doorway panels in Simplified script."
+    },
+    {
+      "character_id": "zh_che",
+      "glyph": "车",
+      "romanization": "chē",
+      "category": "consonant",
+      "codepoints": [
+        "U+8F66"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.28
+            },
+            {
+              "x": 0.78,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.44,
+              "y": 0.14
+            },
+            {
+              "x": 0.28,
+              "y": 0.56
+            },
+            {
+              "x": 0.72,
+              "y": 0.56
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.7
+            },
+            {
+              "x": 0.84,
+              "y": 0.7
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.34
+            },
+            {
+              "x": 0.5,
+              "y": 0.86
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʈʂʰɤ˥/",
+      "mnemonic": "Simplified chariot viewed from the axle and wheels."
+    },
+    {
+      "character_id": "zh_shu",
+      "glyph": "书",
+      "romanization": "shū",
+      "category": "consonant",
+      "codepoints": [
+        "U+4E66"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.28
+            },
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.62,
+              "y": 0.48
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.48
+            },
+            {
+              "x": 0.78,
+              "y": 0.48
+            },
+            {
+              "x": 0.72,
+              "y": 0.76
+            },
+            {
+              "x": 0.6,
+              "y": 0.7
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.14
+            },
+            {
+              "x": 0.48,
+              "y": 0.86
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.62,
+              "y": 0.22
+            },
+            {
+              "x": 0.72,
+              "y": 0.32
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʂu˥/",
+      "mnemonic": "Swift brush strokes with a bookmark dot in the corner."
+    },
+    {
+      "character_id": "zh_xin",
+      "glyph": "心",
+      "romanization": "xīn",
+      "category": "consonant",
+      "codepoints": [
+        "U+5FC3"
+      ],
+      "stroke_count": 4,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.22,
+              "y": 0.48
+            },
+            {
+              "x": 0.16,
+              "y": 0.68
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.4
+            },
+            {
+              "x": 0.4,
+              "y": 0.76
+            },
+            {
+              "x": 0.72,
+              "y": 0.76
+            },
+            {
+              "x": 0.76,
+              "y": 0.62
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.32
+            },
+            {
+              "x": 0.56,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.4
+            },
+            {
+              "x": 0.86,
+              "y": 0.58
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɕin˥/",
+      "mnemonic": "Curved heart cradle anchored by three beat dots."
+    },
+    {
+      "character_id": "zh_ai",
+      "glyph": "爱",
+      "romanization": "ài",
+      "category": "consonant",
+      "codepoints": [
+        "U+7231"
+      ],
+      "stroke_count": 9,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.14
+            },
+            {
+              "x": 0.28,
+              "y": 0.22
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.26
+            },
+            {
+              "x": 0.34,
+              "y": 0.36
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.24
+            },
+            {
+              "x": 0.54,
+              "y": 0.34
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.72,
+              "y": 0.24
+            },
+            {
+              "x": 0.64,
+              "y": 0.36
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.42
+            },
+            {
+              "x": 0.8,
+              "y": 0.42
+            },
+            {
+              "x": 0.74,
+              "y": 0.5
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.26,
+              "y": 0.56
+            },
+            {
+              "x": 0.72,
+              "y": 0.56
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.44
+            },
+            {
+              "x": 0.22,
+              "y": 0.8
+            }
+          ]
+        },
+        {
+          "stroke_index": 8,
+          "points": [
+            {
+              "x": 0.42,
+              "y": 0.64
+            },
+            {
+              "x": 0.68,
+              "y": 0.64
+            },
+            {
+              "x": 0.28,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 9,
+          "points": [
+            {
+              "x": 0.44,
+              "y": 0.68
+            },
+            {
+              "x": 0.8,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/ai˥˩/",
+      "mnemonic": "Cherishing hand reaching down to hold another."
+    },
+    {
+      "character_id": "zh_yan",
+      "glyph": "言",
+      "romanization": "yán",
+      "category": "consonant",
+      "codepoints": [
+        "U+8A00"
+      ],
+      "stroke_count": 7,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.46,
+              "y": 0.14
+            },
+            {
+              "x": 0.54,
+              "y": 0.24
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.16,
+              "y": 0.32
+            },
+            {
+              "x": 0.84,
+              "y": 0.32
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.44
+            },
+            {
+              "x": 0.72,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.56
+            },
+            {
+              "x": 0.72,
+              "y": 0.56
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.66
+            },
+            {
+              "x": 0.3,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.66
+            },
+            {
+              "x": 0.7,
+              "y": 0.66
+            },
+            {
+              "x": 0.7,
+              "y": 0.84
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.84
+            },
+            {
+              "x": 0.7,
+              "y": 0.84
+            }
+          ]
+        }
+      ],
+      "ipa": "/jɛn˧˥/",
+      "mnemonic": "Sound waves rising upward from a speaking mouth."
+    },
+    {
+      "character_id": "zh_xue",
+      "glyph": "学",
+      "romanization": "xué",
+      "category": "consonant",
+      "codepoints": [
+        "U+5B66"
+      ],
+      "stroke_count": 7,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.18
+            },
+            {
+              "x": 0.34,
+              "y": 0.3
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.14
+            },
+            {
+              "x": 0.54,
+              "y": 0.28
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.74,
+              "y": 0.16
+            },
+            {
+              "x": 0.64,
+              "y": 0.32
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.2,
+              "y": 0.36
+            },
+            {
+              "x": 0.8,
+              "y": 0.36
+            },
+            {
+              "x": 0.74,
+              "y": 0.46
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.34,
+              "y": 0.48
+            },
+            {
+              "x": 0.64,
+              "y": 0.48
+            },
+            {
+              "x": 0.5,
+              "y": 0.6
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.5,
+              "y": 0.6
+            },
+            {
+              "x": 0.5,
+              "y": 0.84
+            },
+            {
+              "x": 0.4,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 7,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.68
+            },
+            {
+              "x": 0.82,
+              "y": 0.68
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɕɥɛ˧˥/",
+      "mnemonic": "Bright sparks beneath a roof guiding a young learner."
+    },
+    {
+      "character_id": "zh_hao",
+      "glyph": "好",
+      "romanization": "hǎo",
+      "category": "consonant",
+      "codepoints": [
+        "U+597D"
+      ],
+      "stroke_count": 6,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.32,
+              "y": 0.18
+            },
+            {
+              "x": 0.22,
+              "y": 0.52
+            },
+            {
+              "x": 0.42,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.4,
+              "y": 0.36
+            },
+            {
+              "x": 0.2,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 3,
+          "points": [
+            {
+              "x": 0.14,
+              "y": 0.38
+            },
+            {
+              "x": 0.46,
+              "y": 0.38
+            }
+          ]
+        },
+        {
+          "stroke_index": 4,
+          "points": [
+            {
+              "x": 0.54,
+              "y": 0.24
+            },
+            {
+              "x": 0.78,
+              "y": 0.24
+            },
+            {
+              "x": 0.66,
+              "y": 0.44
+            }
+          ]
+        },
+        {
+          "stroke_index": 5,
+          "points": [
+            {
+              "x": 0.66,
+              "y": 0.44
+            },
+            {
+              "x": 0.66,
+              "y": 0.84
+            },
+            {
+              "x": 0.56,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 6,
+          "points": [
+            {
+              "x": 0.48,
+              "y": 0.54
+            },
+            {
+              "x": 0.86,
+              "y": 0.54
+            }
+          ]
+        }
+      ],
+      "ipa": "/xau˨˩˦/",
+      "mnemonic": "Mother/woman beside child—symbol of harmony and good."
+    }
+  ]
+}

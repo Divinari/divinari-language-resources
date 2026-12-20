@@ -1,0 +1,1677 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "osage",
+  "script_name": "Osage Orthography",
+  "language_codes": [
+    "osa"
+  ],
+  "unicode_block": {
+    "start": "U+104B0",
+    "end": "U+104D3"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "osa_a",
+      "glyph": "𐒰",
+      "romanization": "a",
+      "category": "vowel",
+      "codepoints": [
+        "U+104B0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/a/",
+      "mnemonic": "Unicode Osage orthography letter for 'a' (/a/)."
+    },
+    {
+      "character_id": "osa_ai",
+      "glyph": "𐒱",
+      "romanization": "ai",
+      "category": "vowel",
+      "codepoints": [
+        "U+104B1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ai/",
+      "mnemonic": "Unicode Osage orthography letter for 'ai' (/ai/)."
+    },
+    {
+      "character_id": "osa_ain",
+      "glyph": "𐒲",
+      "romanization": "ain",
+      "category": "vowel",
+      "codepoints": [
+        "U+104B2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ãĩ/",
+      "mnemonic": "Unicode Osage orthography letter for 'ain' (/ãĩ/)."
+    },
+    {
+      "character_id": "osa_ah",
+      "glyph": "𐒳",
+      "romanization": "ah",
+      "category": "vowel",
+      "codepoints": [
+        "U+104B3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ə/",
+      "mnemonic": "Unicode Osage orthography letter for 'ah' (/ə/)."
+    },
+    {
+      "character_id": "osa_e",
+      "glyph": "𐒷",
+      "romanization": "e",
+      "category": "vowel",
+      "codepoints": [
+        "U+104B7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/e/",
+      "mnemonic": "Unicode Osage orthography letter for 'e' (/e/)."
+    },
+    {
+      "character_id": "osa_ein",
+      "glyph": "𐒸",
+      "romanization": "ein",
+      "category": "vowel",
+      "codepoints": [
+        "U+104B8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ẽĩ/",
+      "mnemonic": "Unicode Osage orthography letter for 'ein' (/ẽĩ/)."
+    },
+    {
+      "character_id": "osa_i",
+      "glyph": "𐒻",
+      "romanization": "i",
+      "category": "vowel",
+      "codepoints": [
+        "U+104BB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/i/",
+      "mnemonic": "Unicode Osage orthography letter for 'i' (/i/)."
+    },
+    {
+      "character_id": "osa_o",
+      "glyph": "𐓂",
+      "romanization": "o",
+      "category": "vowel",
+      "codepoints": [
+        "U+104C2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/o/",
+      "mnemonic": "Unicode Osage orthography letter for 'o' (/o/)."
+    },
+    {
+      "character_id": "osa_oin",
+      "glyph": "𐓃",
+      "romanization": "oin",
+      "category": "vowel",
+      "codepoints": [
+        "U+104C3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/õĩ/",
+      "mnemonic": "Unicode Osage orthography letter for 'oin' (/õĩ/)."
+    },
+    {
+      "character_id": "osa_b",
+      "glyph": "𐒴",
+      "romanization": "b",
+      "category": "consonant",
+      "codepoints": [
+        "U+104B4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/b/",
+      "mnemonic": "Unicode Osage orthography letter for 'b' (/b/)."
+    },
+    {
+      "character_id": "osa_ch",
+      "glyph": "𐒵",
+      "romanization": "ch",
+      "category": "consonant",
+      "codepoints": [
+        "U+104B5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʃʰ/",
+      "mnemonic": "Unicode Osage orthography letter for 'ch' (/tʃʰ/)."
+    },
+    {
+      "character_id": "osa_d",
+      "glyph": "𐒶",
+      "romanization": "d",
+      "category": "consonant",
+      "codepoints": [
+        "U+104B6"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/d/",
+      "mnemonic": "Unicode Osage orthography letter for 'd' (/d/)."
+    },
+    {
+      "character_id": "osa_k",
+      "glyph": "𐒼",
+      "romanization": "k",
+      "category": "consonant",
+      "codepoints": [
+        "U+104BC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/k/",
+      "mnemonic": "Unicode Osage orthography letter for 'k' (/k/)."
+    },
+    {
+      "character_id": "osa_hk",
+      "glyph": "𐒽",
+      "romanization": "hk",
+      "category": "consonant",
+      "codepoints": [
+        "U+104BD"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʰk/",
+      "mnemonic": "Unicode Osage orthography letter for 'hk' (/ʰk/)."
+    },
+    {
+      "character_id": "osa_ky",
+      "glyph": "𐒾",
+      "romanization": "ky",
+      "category": "consonant",
+      "codepoints": [
+        "U+104BE"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/kj/",
+      "mnemonic": "Unicode Osage orthography letter for 'ky' (/kj/)."
+    },
+    {
+      "character_id": "osa_p",
+      "glyph": "𐓄",
+      "romanization": "p",
+      "category": "consonant",
+      "codepoints": [
+        "U+104C4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/p/",
+      "mnemonic": "Unicode Osage orthography letter for 'p' (/p/)."
+    },
+    {
+      "character_id": "osa_hp",
+      "glyph": "𐓅",
+      "romanization": "hp",
+      "category": "consonant",
+      "codepoints": [
+        "U+104C5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʰp/",
+      "mnemonic": "Unicode Osage orthography letter for 'hp' (/ʰp/)."
+    },
+    {
+      "character_id": "osa_t",
+      "glyph": "𐓈",
+      "romanization": "t",
+      "category": "consonant",
+      "codepoints": [
+        "U+104C8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/t/",
+      "mnemonic": "Unicode Osage orthography letter for 't' (/t/)."
+    },
+    {
+      "character_id": "osa_ht",
+      "glyph": "𐓉",
+      "romanization": "ht",
+      "category": "consonant",
+      "codepoints": [
+        "U+104C9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʰt/",
+      "mnemonic": "Unicode Osage orthography letter for 'ht' (/ʰt/)."
+    },
+    {
+      "character_id": "osa_tsh",
+      "glyph": "𐓋",
+      "romanization": "tsh",
+      "category": "consonant",
+      "codepoints": [
+        "U+104CB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/tsʰ/",
+      "mnemonic": "Unicode Osage orthography letter for 'tsh' (/tsʰ/)."
+    },
+    {
+      "character_id": "osa_tsej",
+      "glyph": "𐓌",
+      "romanization": "tsʼ",
+      "category": "consonant",
+      "codepoints": [
+        "U+104CC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/tsʼ/",
+      "mnemonic": "Unicode Osage orthography letter for 'tsʼ' (/tsʼ/)."
+    },
+    {
+      "character_id": "osa_h",
+      "glyph": "𐒹",
+      "romanization": "h",
+      "category": "consonant",
+      "codepoints": [
+        "U+104B9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/h/",
+      "mnemonic": "Unicode Osage orthography letter for 'h' (/h/)."
+    },
+    {
+      "character_id": "osa_hy",
+      "glyph": "𐒺",
+      "romanization": "hy",
+      "category": "consonant",
+      "codepoints": [
+        "U+104BA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/hj/",
+      "mnemonic": "Unicode Osage orthography letter for 'hy' (/hj/)."
+    },
+    {
+      "character_id": "osa_s",
+      "glyph": "𐓆",
+      "romanization": "s",
+      "category": "consonant",
+      "codepoints": [
+        "U+104C6"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/s/",
+      "mnemonic": "Unicode Osage orthography letter for 's' (/s/)."
+    },
+    {
+      "character_id": "osa_sh",
+      "glyph": "𐓇",
+      "romanization": "sh",
+      "category": "consonant",
+      "codepoints": [
+        "U+104C7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʃ/",
+      "mnemonic": "Unicode Osage orthography letter for 'sh' (/ʃ/)."
+    },
+    {
+      "character_id": "osa_th",
+      "glyph": "𐓊",
+      "romanization": "th",
+      "category": "consonant",
+      "codepoints": [
+        "U+104CA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ð/",
+      "mnemonic": "Unicode Osage orthography letter for 'th' (/ð/)."
+    },
+    {
+      "character_id": "osa_x",
+      "glyph": "𐓎",
+      "romanization": "x",
+      "category": "consonant",
+      "codepoints": [
+        "U+104CE"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/x/",
+      "mnemonic": "Unicode Osage orthography letter for 'x' (/x/)."
+    },
+    {
+      "character_id": "osa_gh",
+      "glyph": "𐓏",
+      "romanization": "gh",
+      "category": "consonant",
+      "codepoints": [
+        "U+104CF"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɣ/",
+      "mnemonic": "Unicode Osage orthography letter for 'gh' (/ɣ/)."
+    },
+    {
+      "character_id": "osa_z",
+      "glyph": "𐓐",
+      "romanization": "z",
+      "category": "consonant",
+      "codepoints": [
+        "U+104D0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/z/",
+      "mnemonic": "Unicode Osage orthography letter for 'z' (/z/)."
+    },
+    {
+      "character_id": "osa_zh",
+      "glyph": "𐓑",
+      "romanization": "zh",
+      "category": "consonant",
+      "codepoints": [
+        "U+104D1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʒ/",
+      "mnemonic": "Unicode Osage orthography letter for 'zh' (/ʒ/)."
+    },
+    {
+      "character_id": "osa_l",
+      "glyph": "𐒿",
+      "romanization": "l",
+      "category": "consonant",
+      "codepoints": [
+        "U+104BF"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/l/",
+      "mnemonic": "Unicode Osage orthography letter for 'l' (/l/)."
+    },
+    {
+      "character_id": "osa_m",
+      "glyph": "𐓀",
+      "romanization": "m",
+      "category": "consonant",
+      "codepoints": [
+        "U+104C0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/m/",
+      "mnemonic": "Unicode Osage orthography letter for 'm' (/m/)."
+    },
+    {
+      "character_id": "osa_n",
+      "glyph": "𐓁",
+      "romanization": "n",
+      "category": "consonant",
+      "codepoints": [
+        "U+104C1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/n/",
+      "mnemonic": "Unicode Osage orthography letter for 'n' (/n/)."
+    },
+    {
+      "character_id": "osa_w",
+      "glyph": "𐓍",
+      "romanization": "w",
+      "category": "consonant",
+      "codepoints": [
+        "U+104CD"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/w/",
+      "mnemonic": "Unicode Osage orthography letter for 'w' (/w/)."
+    },
+    {
+      "character_id": "osa_br",
+      "glyph": "𐓒",
+      "romanization": "br",
+      "category": "consonant",
+      "codepoints": [
+        "U+104D2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/br/",
+      "mnemonic": "Unicode Osage orthography letter for 'br' (/br/)."
+    },
+    {
+      "character_id": "osa_st",
+      "glyph": "𐓓",
+      "romanization": "st",
+      "category": "consonant",
+      "codepoints": [
+        "U+104D3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/st/",
+      "mnemonic": "Unicode Osage orthography letter for 'st' (/st/)."
+    }
+  ]
+}

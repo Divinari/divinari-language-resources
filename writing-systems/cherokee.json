@@ -1,0 +1,3933 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "cherokee",
+  "script_name": "Cherokee Syllabary",
+  "language_codes": [
+    "chr"
+  ],
+  "unicode_block": {
+    "start": "U+13A0",
+    "end": "U+13F4"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "chr_a",
+      "glyph": "Ꭰ",
+      "romanization": "a",
+      "category": "vowel",
+      "codepoints": [
+        "U+13A0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/a/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'a' (/a/)."
+    },
+    {
+      "character_id": "chr_e",
+      "glyph": "Ꭱ",
+      "romanization": "e",
+      "category": "vowel",
+      "codepoints": [
+        "U+13A1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/e/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'e' (/e/)."
+    },
+    {
+      "character_id": "chr_i",
+      "glyph": "Ꭲ",
+      "romanization": "i",
+      "category": "vowel",
+      "codepoints": [
+        "U+13A2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/i/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'i' (/i/)."
+    },
+    {
+      "character_id": "chr_o",
+      "glyph": "Ꭳ",
+      "romanization": "o",
+      "category": "vowel",
+      "codepoints": [
+        "U+13A3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/o/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'o' (/o/)."
+    },
+    {
+      "character_id": "chr_u",
+      "glyph": "Ꭴ",
+      "romanization": "u",
+      "category": "vowel",
+      "codepoints": [
+        "U+13A4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/u/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'u' (/u/)."
+    },
+    {
+      "character_id": "chr_v",
+      "glyph": "Ꭵ",
+      "romanization": "v",
+      "category": "vowel",
+      "codepoints": [
+        "U+13A5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'v' (/ə̃/)."
+    },
+    {
+      "character_id": "chr_ga",
+      "glyph": "Ꭶ",
+      "romanization": "ga",
+      "category": "syllable",
+      "codepoints": [
+        "U+13A6"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡa/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ga' (/ɡa/)."
+    },
+    {
+      "character_id": "chr_ka",
+      "glyph": "Ꭷ",
+      "romanization": "ka",
+      "category": "syllable",
+      "codepoints": [
+        "U+13A7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/kʰa/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ka' (/kʰa/)."
+    },
+    {
+      "character_id": "chr_ge",
+      "glyph": "Ꭸ",
+      "romanization": "ge",
+      "category": "syllable",
+      "codepoints": [
+        "U+13A8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡe/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ge' (/ɡe/)."
+    },
+    {
+      "character_id": "chr_gi",
+      "glyph": "Ꭹ",
+      "romanization": "gi",
+      "category": "syllable",
+      "codepoints": [
+        "U+13A9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡi/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'gi' (/ɡi/)."
+    },
+    {
+      "character_id": "chr_go",
+      "glyph": "Ꭺ",
+      "romanization": "go",
+      "category": "syllable",
+      "codepoints": [
+        "U+13AA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡo/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'go' (/ɡo/)."
+    },
+    {
+      "character_id": "chr_gu",
+      "glyph": "Ꭻ",
+      "romanization": "gu",
+      "category": "syllable",
+      "codepoints": [
+        "U+13AB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡu/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'gu' (/ɡu/)."
+    },
+    {
+      "character_id": "chr_gv",
+      "glyph": "Ꭼ",
+      "romanization": "gv",
+      "category": "syllable",
+      "codepoints": [
+        "U+13AC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɡə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'gv' (/ɡə̃/)."
+    },
+    {
+      "character_id": "chr_ha",
+      "glyph": "Ꭽ",
+      "romanization": "ha",
+      "category": "syllable",
+      "codepoints": [
+        "U+13AD"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ha/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ha' (/ha/)."
+    },
+    {
+      "character_id": "chr_he",
+      "glyph": "Ꭾ",
+      "romanization": "he",
+      "category": "syllable",
+      "codepoints": [
+        "U+13AE"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/he/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'he' (/he/)."
+    },
+    {
+      "character_id": "chr_hi",
+      "glyph": "Ꭿ",
+      "romanization": "hi",
+      "category": "syllable",
+      "codepoints": [
+        "U+13AF"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/hi/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'hi' (/hi/)."
+    },
+    {
+      "character_id": "chr_ho",
+      "glyph": "Ꮀ",
+      "romanization": "ho",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ho/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ho' (/ho/)."
+    },
+    {
+      "character_id": "chr_hu",
+      "glyph": "Ꮁ",
+      "romanization": "hu",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/hu/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'hu' (/hu/)."
+    },
+    {
+      "character_id": "chr_hv",
+      "glyph": "Ꮂ",
+      "romanization": "hv",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/hə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'hv' (/hə̃/)."
+    },
+    {
+      "character_id": "chr_la",
+      "glyph": "Ꮃ",
+      "romanization": "la",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/la/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'la' (/la/)."
+    },
+    {
+      "character_id": "chr_le",
+      "glyph": "Ꮄ",
+      "romanization": "le",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/le/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'le' (/le/)."
+    },
+    {
+      "character_id": "chr_li",
+      "glyph": "Ꮅ",
+      "romanization": "li",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/li/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'li' (/li/)."
+    },
+    {
+      "character_id": "chr_lo",
+      "glyph": "Ꮆ",
+      "romanization": "lo",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B6"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/lo/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'lo' (/lo/)."
+    },
+    {
+      "character_id": "chr_lu",
+      "glyph": "Ꮇ",
+      "romanization": "lu",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/lu/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'lu' (/lu/)."
+    },
+    {
+      "character_id": "chr_lv",
+      "glyph": "Ꮈ",
+      "romanization": "lv",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/lə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'lv' (/lə̃/)."
+    },
+    {
+      "character_id": "chr_ma",
+      "glyph": "Ꮉ",
+      "romanization": "ma",
+      "category": "syllable",
+      "codepoints": [
+        "U+13B9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ma/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ma' (/ma/)."
+    },
+    {
+      "character_id": "chr_me",
+      "glyph": "Ꮊ",
+      "romanization": "me",
+      "category": "syllable",
+      "codepoints": [
+        "U+13BA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/me/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'me' (/me/)."
+    },
+    {
+      "character_id": "chr_mi",
+      "glyph": "Ꮋ",
+      "romanization": "mi",
+      "category": "syllable",
+      "codepoints": [
+        "U+13BB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/mi/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'mi' (/mi/)."
+    },
+    {
+      "character_id": "chr_mo",
+      "glyph": "Ꮌ",
+      "romanization": "mo",
+      "category": "syllable",
+      "codepoints": [
+        "U+13BC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/mo/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'mo' (/mo/)."
+    },
+    {
+      "character_id": "chr_mu",
+      "glyph": "Ꮍ",
+      "romanization": "mu",
+      "category": "syllable",
+      "codepoints": [
+        "U+13BD"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/mu/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'mu' (/mu/)."
+    },
+    {
+      "character_id": "chr_na",
+      "glyph": "Ꮎ",
+      "romanization": "na",
+      "category": "syllable",
+      "codepoints": [
+        "U+13BE"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/na/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'na' (/na/)."
+    },
+    {
+      "character_id": "chr_hna",
+      "glyph": "Ꮏ",
+      "romanization": "hna",
+      "category": "syllable",
+      "codepoints": [
+        "U+13BF"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/n̥a/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'hna' (/n̥a/)."
+    },
+    {
+      "character_id": "chr_nah",
+      "glyph": "Ꮐ",
+      "romanization": "nah",
+      "category": "syllable",
+      "codepoints": [
+        "U+13C0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/nah/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'nah' (/nah/)."
+    },
+    {
+      "character_id": "chr_ne",
+      "glyph": "Ꮑ",
+      "romanization": "ne",
+      "category": "syllable",
+      "codepoints": [
+        "U+13C1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ne/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ne' (/ne/)."
+    },
+    {
+      "character_id": "chr_ni",
+      "glyph": "Ꮒ",
+      "romanization": "ni",
+      "category": "syllable",
+      "codepoints": [
+        "U+13C2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ni/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ni' (/ni/)."
+    },
+    {
+      "character_id": "chr_no",
+      "glyph": "Ꮓ",
+      "romanization": "no",
+      "category": "syllable",
+      "codepoints": [
+        "U+13C3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/no/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'no' (/no/)."
+    },
+    {
+      "character_id": "chr_nu",
+      "glyph": "Ꮔ",
+      "romanization": "nu",
+      "category": "syllable",
+      "codepoints": [
+        "U+13C4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/nu/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'nu' (/nu/)."
+    },
+    {
+      "character_id": "chr_nv",
+      "glyph": "Ꮕ",
+      "romanization": "nv",
+      "category": "syllable",
+      "codepoints": [
+        "U+13C5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/nə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'nv' (/nə̃/)."
+    },
+    {
+      "character_id": "chr_qua",
+      "glyph": "Ꮖ",
+      "romanization": "qua",
+      "category": "vowel",
+      "codepoints": [
+        "U+13C6"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/kwa/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'qua' (/kwa/)."
+    },
+    {
+      "character_id": "chr_que",
+      "glyph": "Ꮗ",
+      "romanization": "que",
+      "category": "vowel",
+      "codepoints": [
+        "U+13C7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/kwe/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'que' (/kwe/)."
+    },
+    {
+      "character_id": "chr_qui",
+      "glyph": "Ꮘ",
+      "romanization": "qui",
+      "category": "vowel",
+      "codepoints": [
+        "U+13C8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/kwi/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'qui' (/kwi/)."
+    },
+    {
+      "character_id": "chr_quo",
+      "glyph": "Ꮙ",
+      "romanization": "quo",
+      "category": "vowel",
+      "codepoints": [
+        "U+13C9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/kwo/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'quo' (/kwo/)."
+    },
+    {
+      "character_id": "chr_quu",
+      "glyph": "Ꮚ",
+      "romanization": "quu",
+      "category": "vowel",
+      "codepoints": [
+        "U+13CA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/kwu/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'quu' (/kwu/)."
+    },
+    {
+      "character_id": "chr_quv",
+      "glyph": "Ꮛ",
+      "romanization": "quv",
+      "category": "vowel",
+      "codepoints": [
+        "U+13CB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/kwə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'quv' (/kwə̃/)."
+    },
+    {
+      "character_id": "chr_sa",
+      "glyph": "Ꮜ",
+      "romanization": "sa",
+      "category": "syllable",
+      "codepoints": [
+        "U+13CC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/sa/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'sa' (/sa/)."
+    },
+    {
+      "character_id": "chr_s",
+      "glyph": "Ꮝ",
+      "romanization": "s",
+      "category": "syllable",
+      "codepoints": [
+        "U+13CD"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/s/",
+      "mnemonic": "Sequoyah syllabogram pronounced 's' (/s/)."
+    },
+    {
+      "character_id": "chr_se",
+      "glyph": "Ꮞ",
+      "romanization": "se",
+      "category": "syllable",
+      "codepoints": [
+        "U+13CE"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/se/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'se' (/se/)."
+    },
+    {
+      "character_id": "chr_si",
+      "glyph": "Ꮟ",
+      "romanization": "si",
+      "category": "syllable",
+      "codepoints": [
+        "U+13CF"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/si/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'si' (/si/)."
+    },
+    {
+      "character_id": "chr_so",
+      "glyph": "Ꮠ",
+      "romanization": "so",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/so/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'so' (/so/)."
+    },
+    {
+      "character_id": "chr_su",
+      "glyph": "Ꮡ",
+      "romanization": "su",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/su/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'su' (/su/)."
+    },
+    {
+      "character_id": "chr_sv",
+      "glyph": "Ꮢ",
+      "romanization": "sv",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/sə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'sv' (/sə̃/)."
+    },
+    {
+      "character_id": "chr_da",
+      "glyph": "Ꮣ",
+      "romanization": "da",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/da/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'da' (/da/)."
+    },
+    {
+      "character_id": "chr_ta",
+      "glyph": "Ꮤ",
+      "romanization": "ta",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʰa/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ta' (/tʰa/)."
+    },
+    {
+      "character_id": "chr_de",
+      "glyph": "Ꮥ",
+      "romanization": "de",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/de/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'de' (/de/)."
+    },
+    {
+      "character_id": "chr_te",
+      "glyph": "Ꮦ",
+      "romanization": "te",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D6"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʰe/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'te' (/tʰe/)."
+    },
+    {
+      "character_id": "chr_di",
+      "glyph": "Ꮧ",
+      "romanization": "di",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/di/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'di' (/di/)."
+    },
+    {
+      "character_id": "chr_ti",
+      "glyph": "Ꮨ",
+      "romanization": "ti",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʰi/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ti' (/tʰi/)."
+    },
+    {
+      "character_id": "chr_do",
+      "glyph": "Ꮩ",
+      "romanization": "do",
+      "category": "syllable",
+      "codepoints": [
+        "U+13D9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/do/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'do' (/do/)."
+    },
+    {
+      "character_id": "chr_du",
+      "glyph": "Ꮪ",
+      "romanization": "du",
+      "category": "syllable",
+      "codepoints": [
+        "U+13DA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/du/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'du' (/du/)."
+    },
+    {
+      "character_id": "chr_dv",
+      "glyph": "Ꮫ",
+      "romanization": "dv",
+      "category": "syllable",
+      "codepoints": [
+        "U+13DB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/də̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'dv' (/də̃/)."
+    },
+    {
+      "character_id": "chr_dla",
+      "glyph": "Ꮬ",
+      "romanization": "dla",
+      "category": "syllable",
+      "codepoints": [
+        "U+13DC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬa/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'dla' (/tɬa/)."
+    },
+    {
+      "character_id": "chr_tla",
+      "glyph": "Ꮭ",
+      "romanization": "tla",
+      "category": "syllable",
+      "codepoints": [
+        "U+13DD"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬʰa/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tla' (/tɬʰa/)."
+    },
+    {
+      "character_id": "chr_tle",
+      "glyph": "Ꮮ",
+      "romanization": "tle",
+      "category": "syllable",
+      "codepoints": [
+        "U+13DE"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬe/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tle' (/tɬe/)."
+    },
+    {
+      "character_id": "chr_tli",
+      "glyph": "Ꮯ",
+      "romanization": "tli",
+      "category": "syllable",
+      "codepoints": [
+        "U+13DF"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬi/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tli' (/tɬi/)."
+    },
+    {
+      "character_id": "chr_tlo",
+      "glyph": "Ꮰ",
+      "romanization": "tlo",
+      "category": "syllable",
+      "codepoints": [
+        "U+13E0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬo/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tlo' (/tɬo/)."
+    },
+    {
+      "character_id": "chr_tlu",
+      "glyph": "Ꮱ",
+      "romanization": "tlu",
+      "category": "syllable",
+      "codepoints": [
+        "U+13E1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬu/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tlu' (/tɬu/)."
+    },
+    {
+      "character_id": "chr_tlv",
+      "glyph": "Ꮲ",
+      "romanization": "tlv",
+      "category": "syllable",
+      "codepoints": [
+        "U+13E2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/tɬə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tlv' (/tɬə̃/)."
+    },
+    {
+      "character_id": "chr_tsa",
+      "glyph": "Ꮳ",
+      "romanization": "tsa",
+      "category": "syllable",
+      "codepoints": [
+        "U+13E3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/dʒa/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tsa' (/dʒa/)."
+    },
+    {
+      "character_id": "chr_tse",
+      "glyph": "Ꮴ",
+      "romanization": "tse",
+      "category": "syllable",
+      "codepoints": [
+        "U+13E4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/dʒe/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tse' (/dʒe/)."
+    },
+    {
+      "character_id": "chr_tsi",
+      "glyph": "Ꮵ",
+      "romanization": "tsi",
+      "category": "syllable",
+      "codepoints": [
+        "U+13E5"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/dʒi/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tsi' (/dʒi/)."
+    },
+    {
+      "character_id": "chr_tso",
+      "glyph": "Ꮶ",
+      "romanization": "tso",
+      "category": "syllable",
+      "codepoints": [
+        "U+13E6"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/dʒo/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tso' (/dʒo/)."
+    },
+    {
+      "character_id": "chr_tsu",
+      "glyph": "Ꮷ",
+      "romanization": "tsu",
+      "category": "syllable",
+      "codepoints": [
+        "U+13E7"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/dʒu/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tsu' (/dʒu/)."
+    },
+    {
+      "character_id": "chr_tsv",
+      "glyph": "Ꮸ",
+      "romanization": "tsv",
+      "category": "syllable",
+      "codepoints": [
+        "U+13E8"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/dʒə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'tsv' (/dʒə̃/)."
+    },
+    {
+      "character_id": "chr_wa",
+      "glyph": "Ꮹ",
+      "romanization": "wa",
+      "category": "vowel",
+      "codepoints": [
+        "U+13E9"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɰa/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'wa' (/ɰa/)."
+    },
+    {
+      "character_id": "chr_we",
+      "glyph": "Ꮺ",
+      "romanization": "we",
+      "category": "vowel",
+      "codepoints": [
+        "U+13EA"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɰe/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'we' (/ɰe/)."
+    },
+    {
+      "character_id": "chr_wi",
+      "glyph": "Ꮻ",
+      "romanization": "wi",
+      "category": "vowel",
+      "codepoints": [
+        "U+13EB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɰi/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'wi' (/ɰi/)."
+    },
+    {
+      "character_id": "chr_wo",
+      "glyph": "Ꮼ",
+      "romanization": "wo",
+      "category": "vowel",
+      "codepoints": [
+        "U+13EC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɰo/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'wo' (/ɰo/)."
+    },
+    {
+      "character_id": "chr_wu",
+      "glyph": "Ꮽ",
+      "romanization": "wu",
+      "category": "vowel",
+      "codepoints": [
+        "U+13ED"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɰu/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'wu' (/ɰu/)."
+    },
+    {
+      "character_id": "chr_wv",
+      "glyph": "Ꮾ",
+      "romanization": "wv",
+      "category": "vowel",
+      "codepoints": [
+        "U+13EE"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɰə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'wv' (/ɰə̃/)."
+    },
+    {
+      "character_id": "chr_ya",
+      "glyph": "Ꮿ",
+      "romanization": "ya",
+      "category": "vowel",
+      "codepoints": [
+        "U+13EF"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ja/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ya' (/ja/)."
+    },
+    {
+      "character_id": "chr_ye",
+      "glyph": "Ᏸ",
+      "romanization": "ye",
+      "category": "vowel",
+      "codepoints": [
+        "U+13F0"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/je/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'ye' (/je/)."
+    },
+    {
+      "character_id": "chr_yi",
+      "glyph": "Ᏹ",
+      "romanization": "yi",
+      "category": "vowel",
+      "codepoints": [
+        "U+13F1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ji/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'yi' (/ji/)."
+    },
+    {
+      "character_id": "chr_yo",
+      "glyph": "Ᏺ",
+      "romanization": "yo",
+      "category": "vowel",
+      "codepoints": [
+        "U+13F2"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/jo/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'yo' (/jo/)."
+    },
+    {
+      "character_id": "chr_yu",
+      "glyph": "Ᏻ",
+      "romanization": "yu",
+      "category": "vowel",
+      "codepoints": [
+        "U+13F3"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ju/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'yu' (/ju/)."
+    },
+    {
+      "character_id": "chr_yv",
+      "glyph": "Ᏼ",
+      "romanization": "yv",
+      "category": "vowel",
+      "codepoints": [
+        "U+13F4"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/jə̃/",
+      "mnemonic": "Sequoyah syllabogram pronounced 'yv' (/jə̃/)."
+    }
+  ]
+}

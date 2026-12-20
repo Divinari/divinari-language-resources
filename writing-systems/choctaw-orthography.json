@@ -1,0 +1,505 @@
+{
+  "schema_version": "1.0.0",
+  "script_id": "choctaw-orthography",
+  "script_name": "Choctaw Orthography",
+  "language_codes": [
+    "cho"
+  ],
+  "unicode_block": {
+    "start": "U+0020",
+    "end": "U+02BC"
+  },
+  "license": "CC-BY-4.0",
+  "origin_type": "cc_by_4_0",
+  "source_citation": "Divinari open writing-system stroke reference (Unicode standard codepoints and geometric stroke paths)",
+  "contributors": [
+    "Adam Blansett (@adamblansett)",
+    "Divinari Contributors"
+  ],
+  "characters": [
+    {
+      "character_id": "cho_01_v",
+      "glyph": "Ʋ ʋ",
+      "romanization": "v",
+      "category": "vowel",
+      "codepoints": [
+        "U+01B2",
+        "U+0020",
+        "U+028B"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/ə/",
+      "mnemonic": "Byington turned-a representing short mid central vowel."
+    },
+    {
+      "character_id": "cho_02",
+      "glyph": "Ą ą",
+      "romanization": "ą",
+      "category": "vowel",
+      "codepoints": [
+        "U+0104",
+        "U+0020",
+        "U+0105"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ã/",
+      "mnemonic": "Nasalized low vowel."
+    },
+    {
+      "character_id": "cho_03",
+      "glyph": "Į į",
+      "romanization": "į",
+      "category": "vowel",
+      "codepoints": [
+        "U+012E",
+        "U+0020",
+        "U+012F"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ĩ/",
+      "mnemonic": "Nasalized front vowel."
+    },
+    {
+      "character_id": "cho_04",
+      "glyph": "Ǫ ǫ",
+      "romanization": "ǫ",
+      "category": "vowel",
+      "codepoints": [
+        "U+01EA",
+        "U+0020",
+        "U+01EB"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/õ/",
+      "mnemonic": "Nasalized back vowel."
+    },
+    {
+      "character_id": "cho_05",
+      "glyph": "Á á",
+      "romanization": "á",
+      "category": "vowel",
+      "codepoints": [
+        "U+00C1",
+        "U+0020",
+        "U+00E1"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/aː/",
+      "mnemonic": "Long or pitched vowel."
+    },
+    {
+      "character_id": "cho_06",
+      "glyph": "Í í",
+      "romanization": "í",
+      "category": "vowel",
+      "codepoints": [
+        "U+00CD",
+        "U+0020",
+        "U+00ED"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/iː/",
+      "mnemonic": "Long close front vowel."
+    },
+    {
+      "character_id": "cho_07_lh",
+      "glyph": "Lh lh",
+      "romanization": "lh",
+      "category": "consonant",
+      "codepoints": [
+        "U+004C",
+        "U+0068",
+        "U+0020",
+        "U+006C",
+        "U+0068"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.28,
+              "y": 0.24
+            },
+            {
+              "x": 0.28,
+              "y": 0.76
+            },
+            {
+              "x": 0.68,
+              "y": 0.76
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.18,
+              "y": 0.52
+            },
+            {
+              "x": 0.48,
+              "y": 0.44
+            }
+          ]
+        }
+      ],
+      "ipa": "/ɬ/",
+      "mnemonic": "Voiceless lateral fricative (often Byington 'hl')."
+    },
+    {
+      "character_id": "cho_08_sh",
+      "glyph": "Sh sh",
+      "romanization": "sh",
+      "category": "consonant",
+      "codepoints": [
+        "U+0053",
+        "U+0068",
+        "U+0020",
+        "U+0073",
+        "U+0068"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.3,
+              "y": 0.26
+            },
+            {
+              "x": 0.3,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.74
+            },
+            {
+              "x": 0.7,
+              "y": 0.26
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.8
+            },
+            {
+              "x": 0.55,
+              "y": 0.92
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʃ/",
+      "mnemonic": "Voiceless postalveolar fricative."
+    },
+    {
+      "character_id": "cho_09_ch",
+      "glyph": "Ch ch",
+      "romanization": "ch",
+      "category": "consonant",
+      "codepoints": [
+        "U+0043",
+        "U+0068",
+        "U+0020",
+        "U+0063",
+        "U+0068"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.25,
+              "y": 0.78
+            },
+            {
+              "x": 0.5,
+              "y": 0.22
+            },
+            {
+              "x": 0.75,
+              "y": 0.78
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.38,
+              "y": 0.14
+            },
+            {
+              "x": 0.62,
+              "y": 0.08
+            }
+          ]
+        }
+      ],
+      "ipa": "/tʃ/",
+      "mnemonic": "Voiceless affricate."
+    },
+    {
+      "character_id": "cho_10_mark",
+      "glyph": "ʼ",
+      "romanization": "'",
+      "category": "consonant",
+      "codepoints": [
+        "U+02BC"
+      ],
+      "stroke_count": 2,
+      "strokes": [
+        {
+          "stroke_index": 1,
+          "points": [
+            {
+              "x": 0.68,
+              "y": 0.28
+            },
+            {
+              "x": 0.35,
+              "y": 0.35
+            },
+            {
+              "x": 0.3,
+              "y": 0.62
+            },
+            {
+              "x": 0.68,
+              "y": 0.72
+            }
+          ]
+        },
+        {
+          "stroke_index": 2,
+          "points": [
+            {
+              "x": 0.45,
+              "y": 0.16
+            },
+            {
+              "x": 0.62,
+              "y": 0.16
+            }
+          ]
+        }
+      ],
+      "ipa": "/ʔ/",
+      "mnemonic": "Glottal catch separating vowels."
+    }
+  ]
+}

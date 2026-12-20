@@ -15,6 +15,11 @@ def test_repo_scaffolds_pass_all_seven_layers() -> None:
     assert errs == [], f"Unexpected repo validation errors: {errs}"
 
 
+def test_writing_systems_cover_at_least_35_scripts() -> None:
+    ws_files = sorted((ROOT / "writing-systems").glob("*.json"))
+    assert len(ws_files) >= 35, f"Expected >= 35 writing-system specs, found {len(ws_files)}"
+
+
 def test_negative_in_memory_payload_rejections() -> None:
     bad_synth = {
         "entries": [{"term": "kalakal-pampinansiyal-131", "normalized_term": "kalakal-pampinansiyal-131"}]
