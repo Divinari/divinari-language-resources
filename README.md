@@ -13,7 +13,7 @@
 
 ## Language Track Availability
 
-> **Important Note:** Presence of all **`109` catalog language directories** under `languages/` (covering all Philippine, Asia-Pacific, Indigenous Americas, Classical, and Global tracks on Divinari) provides a standardized contribution structure and metadata file—it does **not** mean complete verified datasets already exist for every language. Initial `languages/*/metadata.json` records currently carry `status: "scaffold"` (`verified_entry_count: 0`) pending native-speaker provenance verification and curation.
+> **Important Note:** Presence of all **`129` clean-room language directories** under `languages/` (**`118` live Divinari app languages** — including **`37` Philippine**, `34` Asia-Pacific, `15` Indigenous Americas, and `32` Global & Classical tracks — plus **`11` community curation scaffolds** for additional Philippine regional/indigenous languages awaiting open-licensed lexical coverage) provides a standardized contribution structure and metadata file—it does **not** mean complete verified datasets already exist for every language. Initial `languages/*/metadata.json` records currently carry `status: "scaffold"` (`verified_entry_count: 0`) pending native-speaker provenance verification and curation.
 
 ---
 
