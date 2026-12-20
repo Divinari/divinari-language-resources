@@ -30,6 +30,18 @@
 
 ---
 
+## Featured Free Language & Linguistic Resources
+
+Explore live interactive dictionaries, pronunciation audio, script tools, and regional guides built alongside our open-data mission:
+
+| Resource Type | Links |
+|---|---|
+| **Free Bilingual Dictionaries** | [Multilingual Dictionary](https://divinari.app/tools/dictionary/) • [English ↔ Ibanag](https://divinari.app/tools/dictionary/pairs/english-to-ibanag/) • [English ↔ Aklanon](https://divinari.app/tools/dictionary/pairs/english-to-aklanon/) • [English ↔ Ilocano](https://divinari.app/tools/dictionary/pairs/english-to-ilocano/) • [English ↔ Hiligaynon](https://divinari.app/tools/dictionary/pairs/english-to-hiligaynon/) |
+| **Featured Language Guides** | [Ibanag](https://divinari.app/languages/ibanag/) • [Bisayan / Visayan Languages Guide](https://divinari.app/blog/visayan-dialects/) • [Hebrew](https://divinari.app/languages/hebrew/) • [Swahili](https://divinari.app/languages/swahili/) • [Okinawan](https://divinari.app/languages/okinawan/) |
+| **Interactive Tools** | [Baybayin Script Converter](https://divinari.app/tools/baybayin/) • [68-Language Verb Explorer](https://divinari.app/tools/verbs/) • [Heritage Packs](https://divinari.app/heritage/) |
+
+---
+
 ## Licensing, Contributions & Security
 
 - Linguistic datasets and documentation: **CC BY 4.0** ([LICENSE](./LICENSE)); `schemas/` and `validation/`: **Apache License 2.0**.
