@@ -10,6 +10,13 @@ We welcome native speakers, linguists, educators, and heritage speakers!
 4. **DCO 1.1 Sign-Off (`git commit -s`):** Every commit must include `Signed-off-by: Your Name <you@example.org>`.
 5. **No Auto-Deployment:** Merging a PR publishes to this open `CC BY 4.0` dataset; downstream integration into Divinari's private app occurs separately after manual maintainer audit and attribution updates.
 
+## Key Policies & Contributor Kits
+
+- **Dialect & Regional Variant Tagging:** [`regional-variants/DIALECT_TAGGING_POLICY.md`](./regional-variants/DIALECT_TAGGING_POLICY.md)
+- **Phase 3 Native Linguist Review Rubric:** [`documentation/PHASE3_REVIEW_RUBRIC.md`](./documentation/PHASE3_REVIEW_RUBRIC.md)
+- **Phase 5 WAV Audio Recording Guide:** [`pronunciation/WAV_RECORDING_GUIDE.md`](./pronunciation/WAV_RECORDING_GUIDE.md)
+- **Voice Contributor Release (`CC BY 4.0`):** [`attribution/VOICE_RELEASE_TEMPLATE.md`](./attribution/VOICE_RELEASE_TEMPLATE.md)
+
 ## Run Checks Locally Before Opening a PR
 
 ```bash

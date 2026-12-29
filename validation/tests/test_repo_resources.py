@@ -38,3 +38,18 @@ def test_negative_in_memory_payload_rejections() -> None:
         ]
     }
     assert run_checks.check_payload_rules(bad_span, "mem", "duplicates-and-spans")
+
+
+def test_bcp47_dialect_tag_validation() -> None:
+    good = {"dialect_tag": "ceb-Latn-PH", "bcp47_subtag": "chr-Cher-US"}
+    assert run_checks.check_payload_rules(good, "mem", "bcp47-tags") == []
+
+    bad = {"dialect_tag": "CEB_ph_invalid!"}
+    assert run_checks.check_payload_rules(bad, "mem", "bcp47-tags")
+
+
+def test_phase3_review_kits_present_for_ceb_ilo_hil() -> None:
+    for code in ("ceb", "ilo", "hil"):
+        assert (ROOT / "languages" / code / "REVIEW_KIT.md").exists()
+        assert (ROOT / "languages" / code / "review_signoff.json").exists()
+
