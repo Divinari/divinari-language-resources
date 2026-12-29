@@ -27,6 +27,10 @@ CONTENT_DIRS = ("languages", "regional-variants", "pronunciation", "grammar", "w
 
 DISALLOWED_LICENSE_VALUES = {"CC-BY-SA", "CC-BY-SA-4.0", "ALL RIGHTS RESERVED", "UNKNOWN", "PROPRIETARY"}
 FORBIDDEN_CITATION_TERMS = ("edge-tts", "google tts", "lai ", "pbs 1978+", "kwf commercial")
+BCP47_TAG_RE = re.compile(
+    r"^[a-z]{2,3}(?:-[A-Z][a-z]{3})?(?:-(?:[A-Z]{2}|\d{3}))?(?:-(?:[a-z0-9]{5,8}|\d[a-z0-9]{3}))*$"
+)
+REQUIRED_SIGNOFF_KEYS = {"language_code", "phase", "status", "license", "rubric_version", "reviewed_batches", "reviewers"}
 SYNTHETIC_SUFFIX_RE = re.compile(r"(?:[-_]\d+|\(\d+\))$", re.IGNORECASE)
 SYNTHETIC_TEXT_PATTERNS = [
     re.compile(r"\(nuance\s+\d+\)", re.IGNORECASE),
@@ -171,9 +175,32 @@ def check_syntax_and_encoding(repo_root: pathlib.Path) -> list[str]:
     return errors
 
 
+def check_review_signoff(data: Any, label: str) -> list[str]:
+    errors: list[str] = []
+    if not isinstance(data, dict):
+        return [f"{label}: review_signoff.json must be a JSON object"]
+    missing = sorted(REQUIRED_SIGNOFF_KEYS - set(data.keys()))
+    if missing:
+        errors.append(f"{label}: missing required sign-off keys {missing}")
+    lic = str(data.get("license", "")).strip()
+    if lic not in {"CC-BY-4.0", "CC0-1.0"}:
+        errors.append(f"{label}: invalid license {lic!r}")
+    if data.get("status") not in {"awaiting_review", "in_review", "signed_off"}:
+        errors.append(f"{label}: invalid status {data.get('status')!r}")
+    if not isinstance(data.get("reviewed_batches"), list):
+        errors.append(f"{label}: reviewed_batches must be an array")
+    if not isinstance(data.get("reviewers"), list):
+        errors.append(f"{label}: reviewers must be an array")
+    return errors
+
+
 def check_schemas(repo_root: pathlib.Path, schemas_dir: pathlib.Path) -> list[str]:
     errors: list[str] = []
     for jf in _iter_content_json_files(repo_root):
+        if jf.name.lower() == "review_signoff.json":
+            data = json.loads(jf.read_text(encoding="utf-8"))
+            errors.extend(check_review_signoff(data, str(jf.relative_to(repo_root))))
+            continue
         sname = _infer_schema_name(jf)
         if sname is None:
             errors.append(f"{jf.relative_to(repo_root)}: could not map JSON filename to an approved schema")
@@ -219,6 +246,20 @@ def check_payload_rules(data: dict[str, Any], label: str, mode: str) -> list[str
         for term in FORBIDDEN_CITATION_TERMS:
             if term in cit:
                 errors.append(f"{label}: forbidden citation term {term!r}")
+    elif mode == "bcp47-tags":
+        def walk_tags(node: Any, p: str) -> None:
+            if isinstance(node, dict):
+                for k in ("dialect_tag", "bcp47_subtag"):
+                    val = node.get(k)
+                    if val is not None:
+                        if not isinstance(val, str) or not BCP47_TAG_RE.match(val.strip()):
+                            errors.append(f"{label} {p}.{k}: invalid BCP-47 subtag {val!r}")
+                for k, v in node.items():
+                    walk_tags(v, f"{p}.{k}")
+            elif isinstance(node, list):
+                for i, v in enumerate(node):
+                    walk_tags(v, f"{p}[{i}]")
+        walk_tags(data, "$")
     elif mode == "anti-synthetic":
         def walk(node: Any, p: str) -> None:
             if isinstance(node, dict):
@@ -261,7 +302,7 @@ def run_all_checks(check: str, repo_root: pathlib.Path = ROOT, schemas_dir: path
     for jf in _iter_content_json_files(repo_root):
         data = json.loads(jf.read_text(encoding="utf-8"))
         if isinstance(data, dict):
-            for mode in ("duplicates-and-spans", "provenance-and-license", "anti-synthetic"):
+            for mode in ("duplicates-and-spans", "provenance-and-license", "bcp47-tags", "anti-synthetic"):
                 if check in {mode, "all"}:
                     errors.extend(check_payload_rules(data, str(jf.relative_to(repo_root)), mode))
     if check in {"formatting", "all"}:
@@ -280,6 +321,7 @@ def main() -> int:
             "schema",
             "duplicates-and-spans",
             "provenance-and-license",
+            "bcp47-tags",
             "anti-synthetic",
             "formatting",
         ],
